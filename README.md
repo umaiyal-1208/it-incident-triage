@@ -12,15 +12,15 @@ All tickets, names and contact details in this repository are **fabricated**.
 
 ```mermaid
 flowchart TB
-  subgraph W1["Workflow 2: train and register (GitHub Actions)"]
+  subgraph W1["Training workflow (SageMaker Pipeline)"]
     A[tickets.csv] --> B[Prepare<br/>mask PII, split] --> C[Train] --> D[Evaluate]
     D --> E{Evaluation gate}
     E -- fail --> F[Pipeline fails<br/>nothing registered]
     E -- pass --> G[(Model Registry<br/>PendingManualApproval)]
   end
   G --> H[/Human approves/]
-  subgraph W2["Workflow 3: deploy (GitHub Actions, separate role)"]
-    H --> I[Deploy approved version] --> J[Verify version<br/>and smoke tests]
+  subgraph W2["Deployment workflow (CodeBuild, separate role)"]
+    H -- approval event --> U[Run all tests] --> I[Deploy approved version] --> J[Verify version<br/>and smoke tests]
   end
   J --> K[SageMaker serverless endpoint<br/>IAM-authenticated]
   subgraph APP["Triage app"]
@@ -43,7 +43,8 @@ flowchart TB
 | `pipeline/` | SageMaker Pipeline definition, run script, deployment script |
 | `app/` | Triage workflow, Bedrock client, output validation |
 | `infra/` | CloudFormation stack, setup and cleanup scripts |
-| `.github/workflows/` | Tests, training pipeline, and separate deployment workflow |
+| `ci/` | Deployment workflow for AWS CodeBuild |
+| `.github/workflows/` | The same tests, training and deployment as GitHub Actions workflows |
 | `docs/` | [Technical decision note](docs/technical-decision-note.md) and [evidence](docs/evidence/README.md) |
 
 ## Run locally (no AWS account needed)
@@ -63,18 +64,26 @@ python scripts/local_pipeline.py --label-noise 0.8   # bad model: gate rejects i
    ```bash
    bash infra/setup.sh <github-owner>/<github-repo>
    ```
-2. In GitHub, add the repository secret `AWS_ACCOUNT_ID` (Settings > Secrets and variables > Actions).
-   No AWS keys are stored: GitHub obtains short-lived credentials through OIDC.
-3. Run the workflow **2 - Train and register**.
-4. Review the metrics, then approve the version:
+2. Train, evaluate and register a model:
+   ```bash
+   pip install -r requirements.txt
+   python3 pipeline/run_pipeline.py
+   ```
+3. Review the metrics, then approve the version:
    ```bash
    ARN=$(aws sagemaker list-model-packages --region ap-south-1 --model-package-group-name it-triage-classifier --sort-by CreationTime --sort-order Descending --query 'ModelPackageSummaryList[0].ModelPackageArn' --output text)
    aws sagemaker update-model-package --region ap-south-1 --model-package-arn "$ARN" --model-approval-status Approved --approval-description "Metrics reviewed"
    ```
-5. Run the workflow **3 - Deploy approved model**.
+4. The approval starts the CodeBuild project `it-triage-deploy`. It runs the tests, deploys the
+   version and verifies it. To start it by hand:
+   ```bash
+   aws codebuild start-build --region ap-south-1 --project-name it-triage-deploy
+   ```
+5. Optional: the workflows in `.github/workflows/` do the same from GitHub Actions. They need the
+   repository secret `AWS_ACCOUNT_ID`. No AWS keys are stored: GitHub obtains short-lived
+   credentials through OIDC.
 6. Try it from CloudShell:
    ```bash
-   pip install -r requirements.txt
    python3 scripts/auth_demo.py
    python3 -m app.main T-1001
    python3 -m app.main T-1001 --scenario bedrock-down
@@ -87,8 +96,14 @@ python scripts/local_pipeline.py --label-noise 0.8   # bad model: gate rejects i
 
 ## Rollback
 
-Run workflow 3 with an older approved version number. It redeploys that version, checks that the
-live endpoint uses it, and runs the smoke tests. See the decision note for details.
+Run the deployment workflow with an older approved version number:
+
+```bash
+aws codebuild start-build --region ap-south-1 --project-name it-triage-deploy --environment-variables-override name=VERSION,value=1
+```
+
+It redeploys that version, checks that the live endpoint uses it, and runs the smoke tests.
+See the decision note for details.
 
 ## Reused code and contributions
 

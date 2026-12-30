@@ -1,6 +1,6 @@
 # Technical Decision Note: IT Incident Triage
 
-**Architecture.** SageMaker Pipelines trains the classifier, GitHub Actions starts training and deployment, and Bedrock provides the foundation model (FM). Both models are called from one small app, so masking and failure handling live in one place. All steps run as `ml.t3.medium` processing jobs because new AWS accounts have no training-job quota on CPU instances; the model (TF-IDF with logistic regression) trains in seconds. A serverless endpoint is used because it costs nothing while idle, at the price of a cold start.
+**Architecture.** SageMaker Pipelines trains the classifier, AWS CodeBuild deploys it, and Bedrock provides the foundation model (FM). Both models are called from one small app, so masking and failure handling live in one place. All steps run as `ml.t3.medium` processing jobs because new AWS accounts have no training-job quota on CPU instances; the model (TF-IDF with logistic regression) trains in seconds. A serverless endpoint is used because it costs nothing while idle, at the price of a cold start.
 
 **Registration criteria.** The test set contains only ticket scenarios not seen in training. A model is registered only if all of these hold:
 
@@ -13,7 +13,7 @@
 
 A missing metric counts as a failure. The same `gate.py` runs locally and in the cloud. A model trained on 80% damaged labels is rejected, and the pipeline ends in a Fail step.
 
-**Release criteria.** Passing the gate only registers a version as *PendingManualApproval*. A person reviews the metrics and approves it. Deployment is a separate workflow that refuses unapproved versions. The training and deployment roles are separate, neither can approve a model, and GitHub uses short-lived OIDC credentials instead of stored keys. The endpoint accepts only IAM-signed requests.
+**Release criteria.** Passing the gate only registers a version as *PendingManualApproval*. A person reviews the metrics and approves it. The approval event starts a separate CodeBuild workflow, which runs all tests, refuses unapproved versions, deploys and verifies. The training and deployment roles are separate, neither can approve a model, and no access keys are stored. The endpoint accepts only IAM-signed requests.
 
 **FM safety controls.** (1) Names, emails, phones, IDs, cards, IP addresses and secrets are masked before either model is called; if the check after masking still finds any, nothing is sent. (2) A Bedrock guardrail filters harmful content, prompt attacks and security-weakening advice. (3) The reply must match a strict JSON format and is rejected if it contains destructive commands, links, markup or personal data. Unsafe replies are withheld, never repaired. *Limitation:* free-text names are found only when they match the requester or follow a cue such as "my name is".
 

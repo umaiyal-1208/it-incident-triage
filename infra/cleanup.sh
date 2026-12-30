@@ -16,6 +16,7 @@ aws sagemaker delete-model-package-group --model-package-group-name it-triage-cl
 aws sagemaker delete-pipeline --pipeline-name it-triage-pipeline
 aws logs delete-log-group --log-group-name /aws/sagemaker/Endpoints/it-triage-endpoint
 aws logs delete-log-group --log-group-name /aws/sagemaker/ProcessingJobs
+aws logs delete-log-group --log-group-name /aws/codebuild/it-triage-deploy
 aws s3 rm "s3://it-triage-$ACCOUNT-ap-south-1" --recursive --only-show-errors
 aws cloudformation delete-stack --stack-name it-triage
 aws cloudformation wait stack-delete-complete --stack-name it-triage && echo "All resources deleted"

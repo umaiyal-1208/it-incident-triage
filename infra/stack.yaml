@@ -134,35 +134,117 @@ Resources:
                 "token.actions.githubusercontent.com:sub":
                   - !Sub "repo:${GitHubOwner}@${GitHubOwnerId}/${GitHubRepo}@${GitHubRepoId}:environment:production"
                   - !Sub "repo:${GitHubOwner}/${GitHubRepo}:environment:production"
+      ManagedPolicyArns: [!Ref DeployPolicy]
+
+  # Shared by both ways to run the deployment. It cannot approve models.
+  DeployPolicy:
+    Type: AWS::IAM::ManagedPolicy
+    Properties:
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Action: sagemaker:ListModelPackages
+            Resource: "*"
+          - Effect: Allow
+            Action:
+              - sagemaker:DescribeModelPackage
+              - sagemaker:CreateModel
+              - sagemaker:DescribeModel
+              - sagemaker:CreateEndpointConfig
+              - sagemaker:DescribeEndpointConfig
+              - sagemaker:CreateEndpoint
+              - sagemaker:UpdateEndpoint
+              - sagemaker:DescribeEndpoint
+              - sagemaker:DeleteEndpoint
+              - sagemaker:InvokeEndpoint
+            Resource:
+              - !Sub "arn:aws:sagemaker:${AWS::Region}:${AWS::AccountId}:model/it-triage-*"
+              - !Sub "arn:aws:sagemaker:${AWS::Region}:${AWS::AccountId}:endpoint/it-triage-*"
+              - !Sub "arn:aws:sagemaker:${AWS::Region}:${AWS::AccountId}:endpoint-config/it-triage-*"
+              - !Sub "arn:aws:sagemaker:${AWS::Region}:${AWS::AccountId}:model-package/it-triage-*"
+          - Effect: Allow
+            Action: iam:PassRole
+            Resource: !GetAtt SageMakerRole.Arn
+            Condition: {StringEquals: {"iam:PassedToService": sagemaker.amazonaws.com}}
+
+  # Deployment workflow in CodeBuild. It starts by itself when a person approves a model version.
+  DeployProject:
+    Type: AWS::CodeBuild::Project
+    Properties:
+      Name: it-triage-deploy
+      Description: Test, deploy and verify an approved model version
+      ServiceRole: !GetAtt CodeBuildRole.Arn
+      TimeoutInMinutes: 45
+      Source:
+        Type: GITHUB
+        Location: !Sub "https://github.com/${GitHubOwner}/${GitHubRepo}.git"
+        BuildSpec: ci/deploy-buildspec.yml
+      SourceVersion: main
+      Artifacts: {Type: NO_ARTIFACTS}
+      Environment:
+        Type: LINUX_CONTAINER
+        ComputeType: BUILD_GENERAL1_SMALL
+        Image: aws/codebuild/amazonlinux-x86_64-standard:5.0
+        EnvironmentVariables:
+          - {Name: VERSION, Value: ""}
+
+  CodeBuildRole:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: it-triage-codebuild-deploy
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: {Service: codebuild.amazonaws.com}
+            Action: sts:AssumeRole
+            Condition: {StringEquals: {"aws:SourceAccount": !Ref AWS::AccountId}}
+      ManagedPolicyArns: [!Ref DeployPolicy]
       Policies:
-        - PolicyName: deploy-model
+        - PolicyName: build-logs
           PolicyDocument:
             Version: "2012-10-17"
             Statement:
               - Effect: Allow
-                Action: sagemaker:ListModelPackages
-                Resource: "*"
+                Action: [logs:CreateLogGroup, logs:CreateLogStream, logs:PutLogEvents]
+                Resource: !Sub "arn:aws:logs:${AWS::Region}:${AWS::AccountId}:log-group:/aws/codebuild/it-triage-deploy*"
+
+  ApprovalRule:
+    Type: AWS::Events::Rule
+    Properties:
+      Name: it-triage-model-approved
+      EventPattern:
+        source: [aws.sagemaker]
+        detail-type: [SageMaker Model Package State Change]
+        detail:
+          ModelPackageGroupName: [it-triage-classifier]
+          ModelApprovalStatus: [Approved]
+      Targets:
+        - Id: deploy
+          Arn: !GetAtt DeployProject.Arn
+          RoleArn: !GetAtt ApprovalRole.Arn
+          InputTransformer:
+            InputPathsMap: {version: $.detail.ModelPackageVersion}
+            InputTemplate: '{"environmentVariablesOverride": [{"name": "VERSION", "type": "PLAINTEXT", "value": "<version>"}]}'
+
+  ApprovalRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: {Service: events.amazonaws.com}
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: start-deployment
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
               - Effect: Allow
-                Action:
-                  - sagemaker:DescribeModelPackage
-                  - sagemaker:CreateModel
-                  - sagemaker:DescribeModel
-                  - sagemaker:CreateEndpointConfig
-                  - sagemaker:DescribeEndpointConfig
-                  - sagemaker:CreateEndpoint
-                  - sagemaker:UpdateEndpoint
-                  - sagemaker:DescribeEndpoint
-                  - sagemaker:DeleteEndpoint
-                  - sagemaker:InvokeEndpoint
-                Resource:
-                  - !Sub "arn:aws:sagemaker:${AWS::Region}:${AWS::AccountId}:model/it-triage-*"
-                  - !Sub "arn:aws:sagemaker:${AWS::Region}:${AWS::AccountId}:endpoint/it-triage-*"
-                  - !Sub "arn:aws:sagemaker:${AWS::Region}:${AWS::AccountId}:endpoint-config/it-triage-*"
-                  - !Sub "arn:aws:sagemaker:${AWS::Region}:${AWS::AccountId}:model-package/it-triage-*"
-              - Effect: Allow
-                Action: iam:PassRole
-                Resource: !GetAtt SageMakerRole.Arn
-                Condition: {StringEquals: {"iam:PassedToService": sagemaker.amazonaws.com}}
+                Action: codebuild:StartBuild
+                Resource: !GetAtt DeployProject.Arn
 
   Guardrail:
     Type: AWS::Bedrock::Guardrail

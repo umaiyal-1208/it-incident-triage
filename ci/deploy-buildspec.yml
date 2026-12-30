@@ -1,0 +1,20 @@
+# Deployment workflow, run by AWS CodeBuild. It is separate from the training pipeline.
+# Any failed command stops the build, so a model is never deployed when a test fails.
+version: 0.2
+phases:
+  install:
+    runtime-versions:
+      python: 3.9
+    commands:
+      - pip install -q -r requirements-dev.txt
+  pre_build:
+    commands:
+      - python -m pytest -v
+      - echo "Gate check 1 - a good model must pass"
+      - python scripts/local_pipeline.py
+      - echo "Gate check 2 - a bad model must be rejected"
+      - if python scripts/local_pipeline.py --label-noise 0.8; then echo "The gate accepted a bad model"; exit 1; fi
+  build:
+    commands:
+      # VERSION is set by the approval event, or by hand for a rollback. Empty = newest approved.
+      - python pipeline/deploy.py ${VERSION:+--version "$VERSION"}
