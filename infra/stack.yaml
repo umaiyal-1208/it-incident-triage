@@ -54,6 +54,7 @@ Resources:
                   - sagemaker:StopProcessingJob
                   - sagemaker:CreateModelPackage
                   - sagemaker:DescribeModelPackage
+                  - sagemaker:CreateModelPackageGroup  # the Register step always makes this call
                   - sagemaker:DescribeModelPackageGroup
                   - sagemaker:AddTags
                 Resource: !Sub "arn:aws:sagemaker:${AWS::Region}:${AWS::AccountId}:*"
