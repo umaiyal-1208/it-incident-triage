@@ -1,0 +1,26 @@
+name: 3 - Deploy approved model
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Approved model version (empty = newest approved; older number = rollback)"
+        default: ""
+permissions: {contents: read, id-token: write}
+concurrency: deploy
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install boto3
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::${{ secrets.AWS_ACCOUNT_ID }}:role/it-triage-github-deploy
+          aws-region: ap-south-1
+      - run: python pipeline/deploy.py ${VERSION:+--version "$VERSION"}
+        env:
+          VERSION: ${{ inputs.version }}

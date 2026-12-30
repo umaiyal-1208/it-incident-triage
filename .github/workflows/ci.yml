@@ -1,0 +1,21 @@
+name: 1 - Tests
+on:
+  push: {branches: [main]}
+  pull_request:
+permissions: {contents: read}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.9", cache: pip}
+      - run: pip install -r requirements-dev.txt
+      - run: python -m pytest -v
+      - name: A good model passes the gate
+        run: python scripts/local_pipeline.py
+      - name: A bad model is rejected
+        run: |
+          if python scripts/local_pipeline.py --label-noise 0.8; then
+            echo "The gate accepted a bad model"; exit 1
+          fi

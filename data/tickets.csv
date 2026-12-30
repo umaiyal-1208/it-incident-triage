@@ -1,0 +1,961 @@
+scenario_id,text,team
+HAR-01,Urgent: Printer on floor 2 has a paper jam. There is no workaround. It has happened twice this week. Contact me at ruwan.fakeratne@example.com or +1 202-555-0183.,Hardware
+APP-09,Search feature in the web application returns an error page. Only one person is affected. It started this morning. Contact me at sahan.demosinghe@example.com or +1 202-555-0148.,Application
+DAT-05,Database connection pool is exhausted. It has happened twice this week. Only one person is affected.,Database
+NET-14,Urgent: Wi-Fi connection fails for guests in the office. It started this morning. It worked fine yesterday.,Application
+APP-02,"Hello, Mobile app freezes on the payment screen. This affects the whole team. It worked fine yesterday.",Application
+NET-02,Good morning. Network is very slow in the branch office. There is no workaround. Only one person is affected.,Network
+APP-00,Good morning. Payroll application crashes when opening a report. Please help as soon as possible. This affects the whole team. Contact me at tharushi.examplar@example.com or +1 202-555-0190.,Application
+HAR-05,Good morning. Desktop computer does not power on. It has happened twice this week. Only one person is affected.,Hardware
+APP-06,"Hello, The app crashes on start after the latest release. This affects the whole team. Only one person is affected.",Application
+ACC-04,Urgent: User needs permission to the HR group. It started this morning. Please help as soon as possible.,Access Management
+HAR-09,"Hi team, Mouse and keyboard are not detected by the docking station. It started this morning. It worked fine yesterday.",Hardware
+NET-11,"Hi team, No internet connection on the wired LAN port. It has happened twice this week. This affects the whole team. Contact me at kavya.mockwell@example.com or +1 202-555-0107.",Network
+DAT-04,"Hello, Replication lag on the standby database. It has happened twice this week. It started this morning. Contact me at priya.sampleton@example.com or +1 202-555-0141.",Database
+HAR-06,"Hi team, Monitor is flickering. Please help as soon as possible. It worked fine yesterday.",Hardware
+DAT-15,Slow query after the database index rebuild. Please help as soon as possible. There is no workaround.,Database
+ACC-00,Urgent: Password reset is needed for a locked account. We have a client deadline today. Only one person is affected. Contact me at meera.testperson@example.com or +1 202-555-0150.,Access Management
+NET-00,"Hello, VPN connection drops every few minutes. It has happened twice this week. It worked fine yesterday.",Network
+DAT-02,Urgent: Deadlocks reported on the orders table. Only one person is affected. It worked fine yesterday. Contact me at imran.testperson@example.com or +1 202-555-0157.,Database
+HAR-00,Urgent: Laptop screen is cracked. There is no workaround. We have a client deadline today.,Application
+DAT-09,Good morning. Database replication has stopped. Please help as soon as possible. Only one person is affected. Contact me at arjun.sampleton@example.com or +1 202-555-0149.,Database
+DAT-05,"Hi team, Database connection pool is exhausted. It has happened twice this week. Only one person is affected. Contact me at kavya.fakeratne@example.com or +1 202-555-0190.",Database
+DAT-12,Good morning. Query on the orders table causes blocking locks. This affects the whole team. There is no workaround.,Database
+HAR-02,"Hi team, Laptop battery does not charge. It worked fine yesterday. It started this morning.",Hardware
+NET-06,"Hi team, Firewall is blocking traffic to the partner network. It started this morning. It worked fine yesterday.",Network
+APP-14,"Hi team, Upload feature in the mobile app crashes. There is no workaround. It started this morning. Contact me at imran.mockwell@example.com or +1 202-555-0101.",Application
+NET-12,"Hi team, Firewall rule change stopped the VPN traffic. We have a client deadline today. It has happened twice this week.",Network
+HAR-02,Urgent: Laptop battery does not charge. It has happened twice this week. Please help as soon as possible.,Hardware
+APP-05,"Hello, HR portal shows an error when submitting a leave form. This affects the whole team. There is no workaround.",Network
+ACC-03,Urgent: Account is locked after too many login attempts. We have a client deadline today. There is no workaround.,Access Management
+HAR-14,Urgent: Laptop does not power on after a liquid spill. It started this morning. Please help as soon as possible.,Hardware
+DAT-13,Good morning. SQL agent backup job failed overnight. It started this morning. It worked fine yesterday.,Database
+APP-08,Invoice form in the portal does not save. Please help as soon as possible. We have a client deadline today. Contact me at sahan.sampleton@example.com or +1 202-555-0126.,Application
+APP-14,"Hello, Upload feature in the mobile app crashes. It has happened twice this week. Please help as soon as possible. Contact me at sahan.mockwell@example.com or +1 202-555-0143.",Application
+APP-01,Web portal shows error 500 after the new release. Please help as soon as possible. This affects the whole team.,Application
+ACC-05,Urgent: Leaver account must be disabled today. It started this morning. We have a client deadline today.,Access Management
+DAT-00,Urgent: SQL query is running very slowly on the reporting database. Only one person is affected. We have a client deadline today.,Database
+DAT-03,Nightly database backup failed. It has happened twice this week. It worked fine yesterday.,Database
+HAR-12,"Hi team, Printer is out of toner and shows a paper tray fault. It has happened twice this week. This affects the whole team. Contact me at dilini.mockwell@example.com or +1 202-555-0119.",Hardware
+NET-09,"Hello, Router reboot caused a network outage at the branch. It worked fine yesterday. It started this morning.",Network
+HAR-02,"Hi team, Laptop battery does not charge. We have a client deadline today. This affects the whole team.",Hardware
+HAR-03,Urgent: Docking station does not detect the monitor. There is no workaround. Only one person is affected. Contact me at imran.testperson@example.com or +1 202-555-0135.,Hardware
+NET-03,Urgent: DNS is not resolving internal host names. It started this morning. We have a client deadline today.,Network
+NET-06,Urgent: Firewall is blocking traffic to the partner network. There is no workaround. It has happened twice this week.,Network
+APP-02,"Hello, Mobile app freezes on the payment screen. There is no workaround. It worked fine yesterday. Contact me at priya.sampleton@example.com or +1 202-555-0187.",Application
+NET-05,Good morning. High packet loss on the WAN link to the branch. We have a client deadline today. It started this morning. Contact me at imran.testperson@example.com or +1 202-555-0155.,Application
+HAR-14,"Hi team, Laptop does not power on after a liquid spill. We have a client deadline today. It started this morning. Contact me at priya.examplar@example.com or +1 202-555-0134.",Hardware
+HAR-07,Urgent: Printer prints blank pages. Only one person is affected. It has happened twice this week. Contact me at ruwan.mockwell@example.com or +1 202-555-0165.,Hardware
+ACC-00,Urgent: Password reset is needed for a locked account. It worked fine yesterday. We have a client deadline today.,Access Management
+APP-10,New release broke the checkout page on the web portal. Please help as soon as possible. It worked fine yesterday.,Application
+DAT-14,Good morning. Schema migration left the database table locked. Only one person is affected. It worked fine yesterday.,Database
+ACC-05,Leaver account must be disabled today. It started this morning. There is no workaround.,Access Management
+APP-03,Urgent: Export button in the finance application does nothing. Please help as soon as possible. It started this morning. Contact me at kavya.testperson@example.com or +1 202-555-0199.,Application
+APP-06,"Hi team, The app crashes on start after the latest release. Please help as soon as possible. We have a client deadline today.",Application
+DAT-13,Urgent: SQL agent backup job failed overnight. It started this morning. It has happened twice this week. Contact me at meera.testperson@example.com or +1 202-555-0149.,Database
+DAT-05,"Hi team, Database connection pool is exhausted. It worked fine yesterday. It has happened twice this week.",Database
+ACC-10,Good morning. Single sign-on login fails for one user account. It has happened twice this week. We have a client deadline today.,Access Management
+DAT-07,"Hello, Restore of the database backup did not complete. Only one person is affected. There is no workaround.",Database
+DAT-10,Stored procedure returns duplicate rows from the table. It worked fine yesterday. It started this morning.,Database
+ACC-13,"Hello, Locked account after a password change. It worked fine yesterday. Only one person is affected.",Access Management
+HAR-08,"Hello, Laptop fan is loud and the device overheats. This affects the whole team. It started this morning.",Hardware
+HAR-07,"Hello, Printer prints blank pages. It worked fine yesterday. It started this morning.",Hardware
+APP-01,"Hi team, Web portal shows error 500 after the new release. It has happened twice this week. Only one person is affected.",Application
+HAR-10,Good morning. Laptop charger is broken. It started this morning. Please help as soon as possible.,Hardware
+NET-02,Network is very slow in the branch office. We have a client deadline today. Only one person is affected. Contact me at imran.mockwell@example.com or +1 202-555-0102.,Network
+NET-07,VPN client cannot reach the gateway. It worked fine yesterday. It started this morning.,Network
+APP-04,Application page is blank after the update. There is no workaround. We have a client deadline today.,Application
+HAR-13,Urgent: Desktop hard drive makes a clicking noise. It worked fine yesterday. It has happened twice this week. Contact me at dilini.sampleton@example.com or +1 202-555-0175.,Hardware
+ACC-03,"Hello, Account is locked after too many login attempts. Only one person is affected. It started this morning.",Access Management
+APP-06,The app crashes on start after the latest release. It worked fine yesterday. There is no workaround.,Application
+ACC-06,"Hi team, Password expired and the user cannot log in. There is no workaround. It worked fine yesterday.",Access Management
+NET-00,"Hello, VPN connection drops every few minutes. It worked fine yesterday. This affects the whole team. Contact me at imran.testperson@example.com or +1 202-555-0127.",Network
+NET-01,Good morning. Cannot connect to the office Wi-Fi. Only one person is affected. It worked fine yesterday. Contact me at arjun.fakeratne@example.com or +1 202-555-0114.,Network
+ACC-10,Urgent: Single sign-on login fails for one user account. It worked fine yesterday. Please help as soon as possible.,Access Management
+DAT-09,Urgent: Database replication has stopped. It has happened twice this week. There is no workaround.,Database
+ACC-06,"Hello, Password expired and the user cannot log in. There is no workaround. Only one person is affected. Contact me at dilini.mockwell@example.com or +1 202-555-0171.",Access Management
+APP-01,"Hi team, Web portal shows error 500 after the new release. Only one person is affected. It has happened twice this week. Contact me at tharushi.mockwell@example.com or +1 202-555-0197.",Application
+HAR-07,"Hello, Printer prints blank pages. It started this morning. We have a client deadline today.",Hardware
+NET-09,Good morning. Router reboot caused a network outage at the branch. Only one person is affected. We have a client deadline today.,Network
+DAT-02,"Hello, Deadlocks reported on the orders table. This affects the whole team. Please help as soon as possible. Contact me at kavya.fakeratne@example.com or +1 202-555-0198.",Database
+HAR-15,Second monitor stays black when plugged into the laptop. It has happened twice this week. We have a client deadline today.,Hardware
+HAR-05,Desktop computer does not power on. It has happened twice this week. This affects the whole team.,Hardware
+NET-10,Good morning. Network latency is high between the two offices. There is no workaround. Only one person is affected.,Network
+ACC-00,"Hi team, Password reset is needed for a locked account. We have a client deadline today. Only one person is affected.",Access Management
+ACC-07,MFA device was lost and the user needs a login reset. Only one person is affected. It has happened twice this week. Contact me at nimal.examplar@example.com or +1 202-555-0171.,Access Management
+ACC-15,Good morning. New user account cannot log in with MFA. It has happened twice this week. It worked fine yesterday. Contact me at kavya.sampleton@example.com or +1 202-555-0116.,Access Management
+ACC-02,"Hello, MFA code is not accepted at login. There is no workaround. We have a client deadline today. Contact me at sahan.fakeratne@example.com or +1 202-555-0183.",Access Management
+ACC-05,"Hi team, Leaver account must be disabled today. It worked fine yesterday. There is no workaround. Contact me at kavya.examplar@example.com or +1 202-555-0114.",Access Management
+APP-00,Payroll application crashes when opening a report. Only one person is affected. It worked fine yesterday.,Application
+DAT-10,"Hi team, Stored procedure returns duplicate rows from the table. It started this morning. Only one person is affected. Contact me at imran.fakeratne@example.com or +1 202-555-0166.",Database
+DAT-13,SQL agent backup job failed overnight. Only one person is affected. Please help as soon as possible.,Database
+HAR-05,"Hello, Desktop computer does not power on. It has happened twice this week. Please help as soon as possible.",Hardware
+APP-04,Application page is blank after the update. This affects the whole team. It worked fine yesterday. Contact me at ruwan.sampleton@example.com or +1 202-555-0136.,Application
+ACC-02,"Hi team, MFA code is not accepted at login. It worked fine yesterday. There is no workaround. Contact me at dilini.examplar@example.com or +1 202-555-0168.",Access Management
+ACC-05,"Hi team, Leaver account must be disabled today. It started this morning. Please help as soon as possible.",Network
+NET-06,"Hi team, Firewall is blocking traffic to the partner network. Only one person is affected. We have a client deadline today. Contact me at nimal.fakeratne@example.com or +1 202-555-0159.",Network
+DAT-13,SQL agent backup job failed overnight. Only one person is affected. It has happened twice this week. Contact me at meera.sampleton@example.com or +1 202-555-0124.,Database
+ACC-12,"Hello, User was removed from the permission group by mistake. Only one person is affected. We have a client deadline today.",Network
+ACC-14,"Hello, Request for admin permission on a shared mailbox. We have a client deadline today. Only one person is affected. Contact me at ruwan.demosinghe@example.com or +1 202-555-0138.",Access Management
+ACC-14,"Hello, Request for admin permission on a shared mailbox. It has happened twice this week. This affects the whole team.",Access Management
+ACC-07,"Hi team, MFA device was lost and the user needs a login reset. There is no workaround. We have a client deadline today. Contact me at priya.testperson@example.com or +1 202-555-0184.",Access Management
+HAR-03,"Hi team, Docking station does not detect the monitor. We have a client deadline today. It has happened twice this week. Contact me at meera.fakeratne@example.com or +1 202-555-0173.",Hardware
+ACC-04,"Hi team, User needs permission to the HR group. Please help as soon as possible. We have a client deadline today. Contact me at imran.mockwell@example.com or +1 202-555-0198.",Access Management
+HAR-03,"Hi team, Docking station does not detect the monitor. It started this morning. This affects the whole team.",Hardware
+DAT-04,Good morning. Replication lag on the standby database. There is no workaround. We have a client deadline today. Contact me at sahan.mockwell@example.com or +1 202-555-0123.,Database
+HAR-03,"Hello, Docking station does not detect the monitor. It has happened twice this week. There is no workaround.",Hardware
+DAT-09,Good morning. Database replication has stopped. It worked fine yesterday. It has happened twice this week. Contact me at priya.examplar@example.com or +1 202-555-0151.,Database
+ACC-11,"Hi team, Contractor account needs an access extension. It worked fine yesterday. It has happened twice this week.",Access Management
+NET-01,Cannot connect to the office Wi-Fi. We have a client deadline today. It has happened twice this week.,Network
+APP-02,"Hello, Mobile app freezes on the payment screen. Only one person is affected. There is no workaround.",Application
+ACC-09,"Hi team, Access denied when opening the shared folder. This affects the whole team. Only one person is affected.",Access Management
+HAR-07,Printer prints blank pages. We have a client deadline today. There is no workaround.,Hardware
+NET-15,"Hi team, DNS lookup is slow over the VPN connection. It worked fine yesterday. There is no workaround.",Network
+DAT-10,Stored procedure returns duplicate rows from the table. It worked fine yesterday. It started this morning.,Database
+DAT-05,Urgent: Database connection pool is exhausted. There is no workaround. Only one person is affected.,Database
+APP-11,"Hello, Application shows a bug in the date field on the form. It has happened twice this week. It started this morning.",Application
+NET-04,Urgent: Switch on floor 3 is offline and the network is down. It started this morning. We have a client deadline today. Contact me at imran.testperson@example.com or +1 202-555-0139.,Network
+APP-14,Good morning. Upload feature in the mobile app crashes. It started this morning. It has happened twice this week. Contact me at tharushi.fakeratne@example.com or +1 202-555-0145.,Application
+HAR-11,"Hi team, Headset microphone is broken. Please help as soon as possible. This affects the whole team. Contact me at nimal.fakeratne@example.com or +1 202-555-0118.",Hardware
+HAR-08,"Hi team, Laptop fan is loud and the device overheats. There is no workaround. Only one person is affected.",Hardware
+APP-13,Finance portal throws an error when exporting a report. This affects the whole team. Please help as soon as possible.,Application
+NET-08,Wi-Fi signal is weak and the connection drops in the meeting room. There is no workaround. It worked fine yesterday. Contact me at meera.demosinghe@example.com or +1 202-555-0162.,Network
+HAR-05,"Hi team, Desktop computer does not power on. It started this morning. This affects the whole team. Contact me at ruwan.fakeratne@example.com or +1 202-555-0143.",Hardware
+NET-08,Urgent: Wi-Fi signal is weak and the connection drops in the meeting room. It started this morning. Please help as soon as possible.,Network
+NET-15,Urgent: DNS lookup is slow over the VPN connection. It worked fine yesterday. There is no workaround.,Network
+HAR-15,Urgent: Second monitor stays black when plugged into the laptop. It started this morning. Only one person is affected.,Hardware
+NET-07,Urgent: VPN client cannot reach the gateway. Only one person is affected. It worked fine yesterday.,Network
+DAT-04,Urgent: Replication lag on the standby database. It worked fine yesterday. It started this morning.,Database
+APP-05,"Hello, HR portal shows an error when submitting a leave form. We have a client deadline today. Only one person is affected. Contact me at dilini.examplar@example.com or +1 202-555-0152.",Access Management
+NET-03,"Hi team, DNS is not resolving internal host names. It worked fine yesterday. This affects the whole team.",Network
+HAR-00,"Hello, Laptop screen is cracked. There is no workaround. It has happened twice this week.",Database
+DAT-06,"Hi team, Index is missing on the customer table and the query times out. Please help as soon as possible. It has happened twice this week.",Database
+DAT-11,Tablespace is full on the production database. We have a client deadline today. Only one person is affected. Contact me at meera.fakeratne@example.com or +1 202-555-0176.,Database
+APP-00,Good morning. Payroll application crashes when opening a report. We have a client deadline today. It has happened twice this week.,Application
+APP-03,Urgent: Export button in the finance application does nothing. Please help as soon as possible. Only one person is affected. Contact me at imran.testperson@example.com or +1 202-555-0172.,Application
+ACC-14,Good morning. Request for admin permission on a shared mailbox. It worked fine yesterday. There is no workaround.,Access Management
+NET-00,Urgent: VPN connection drops every few minutes. We have a client deadline today. Only one person is affected. Contact me at kavya.testperson@example.com or +1 202-555-0113.,Network
+DAT-15,Urgent: Slow query after the database index rebuild. Only one person is affected. It worked fine yesterday.,Database
+ACC-09,Good morning. Access denied when opening the shared folder. It started this morning. It has happened twice this week. Contact me at meera.demosinghe@example.com or +1 202-555-0173.,Access Management
+DAT-13,"Hi team, SQL agent backup job failed overnight. It has happened twice this week. Please help as soon as possible.",Database
+APP-13,"Hello, Finance portal throws an error when exporting a report. It started this morning. This affects the whole team. Contact me at nimal.fakeratne@example.com or +1 202-555-0183.",Application
+NET-00,"Hello, VPN connection drops every few minutes. We have a client deadline today. Please help as soon as possible. Contact me at priya.demosinghe@example.com or +1 202-555-0184.",Network
+ACC-10,"Hi team, Single sign-on login fails for one user account. Please help as soon as possible. Only one person is affected. Contact me at kavya.testperson@example.com or +1 202-555-0183.",Access Management
+NET-06,Firewall is blocking traffic to the partner network. It worked fine yesterday. It has happened twice this week.,Hardware
+ACC-11,"Hi team, Contractor account needs an access extension. Only one person is affected. It started this morning. Contact me at imran.testperson@example.com or +1 202-555-0191.",Access Management
+DAT-12,"Hi team, Query on the orders table causes blocking locks. This affects the whole team. It started this morning.",Database
+DAT-06,Urgent: Index is missing on the customer table and the query times out. There is no workaround. Only one person is affected. Contact me at tharushi.testperson@example.com or +1 202-555-0106.,Database
+HAR-14,Good morning. Laptop does not power on after a liquid spill. This affects the whole team. It worked fine yesterday.,Hardware
+NET-10,Network latency is high between the two offices. It started this morning. We have a client deadline today.,Network
+HAR-08,"Hello, Laptop fan is loud and the device overheats. It started this morning. Please help as soon as possible.",Hardware
+DAT-12,Query on the orders table causes blocking locks. This affects the whole team. It worked fine yesterday.,Database
+HAR-12,"Hi team, Printer is out of toner and shows a paper tray fault. We have a client deadline today. Only one person is affected.",Hardware
+HAR-13,Good morning. Desktop hard drive makes a clicking noise. We have a client deadline today. This affects the whole team.,Access Management
+HAR-00,Good morning. Laptop screen is cracked. We have a client deadline today. There is no workaround. Contact me at kavya.examplar@example.com or +1 202-555-0119.,Hardware
+APP-15,Urgent: CRM application screen freezes when saving a form. Only one person is affected. We have a client deadline today.,Hardware
+APP-12,Urgent: Dashboard page in the app does not load after the update. Only one person is affected. We have a client deadline today. Contact me at imran.sampleton@example.com or +1 202-555-0133.,Application
+ACC-04,"Hi team, User needs permission to the HR group. It started this morning. We have a client deadline today. Contact me at priya.examplar@example.com or +1 202-555-0172.",Access Management
+NET-01,"Hi team, Cannot connect to the office Wi-Fi. It started this morning. There is no workaround.",Network
+HAR-03,"Hello, Docking station does not detect the monitor. Please help as soon as possible. Only one person is affected.",Hardware
+ACC-09,Access denied when opening the shared folder. Please help as soon as possible. It started this morning.,Access Management
+ACC-08,Urgent: Role change requires new access permission. There is no workaround. We have a client deadline today.,Access Management
+DAT-11,Good morning. Tablespace is full on the production database. It has happened twice this week. It started this morning. Contact me at imran.sampleton@example.com or +1 202-555-0175.,Database
+ACC-09,Urgent: Access denied when opening the shared folder. There is no workaround. It started this morning. Contact me at imran.fakeratne@example.com or +1 202-555-0172.,Access Management
+ACC-00,"Hello, Password reset is needed for a locked account. It has happened twice this week. It worked fine yesterday.",Access Management
+ACC-15,New user account cannot log in with MFA. It has happened twice this week. Only one person is affected.,Access Management
+NET-04,"Hi team, Switch on floor 3 is offline and the network is down. We have a client deadline today. Please help as soon as possible. Contact me at nimal.demosinghe@example.com or +1 202-555-0199.",Network
+HAR-08,"Hello, Laptop fan is loud and the device overheats. It has happened twice this week. We have a client deadline today.",Hardware
+HAR-15,"Hi team, Second monitor stays black when plugged into the laptop. Only one person is affected. This affects the whole team.",Hardware
+DAT-04,"Hello, Replication lag on the standby database. It worked fine yesterday. Only one person is affected.",Database
+ACC-11,Contractor account needs an access extension. It worked fine yesterday. There is no workaround. Contact me at tharushi.demosinghe@example.com or +1 202-555-0129.,Access Management
+HAR-00,Urgent: Laptop screen is cracked. We have a client deadline today. It has happened twice this week. Contact me at sahan.examplar@example.com or +1 202-555-0107.,Hardware
+NET-08,Wi-Fi signal is weak and the connection drops in the meeting room. It has happened twice this week. Only one person is affected.,Network
+HAR-03,Good morning. Docking station does not detect the monitor. This affects the whole team. It has happened twice this week.,Hardware
+ACC-08,"Hi team, Role change requires new access permission. We have a client deadline today. It worked fine yesterday. Contact me at ruwan.sampleton@example.com or +1 202-555-0179.",Access Management
+NET-09,Router reboot caused a network outage at the branch. It worked fine yesterday. We have a client deadline today.,Network
+ACC-12,User was removed from the permission group by mistake. There is no workaround. Please help as soon as possible.,Access Management
+DAT-01,Good morning. Database server is out of storage for the transaction log. There is no workaround. It has happened twice this week.,Database
+HAR-11,Headset microphone is broken. This affects the whole team. It started this morning. Contact me at imran.mockwell@example.com or +1 202-555-0192.,Hardware
+APP-10,"Hi team, New release broke the checkout page on the web portal. It started this morning. This affects the whole team.",Application
+DAT-03,Urgent: Nightly database backup failed. Only one person is affected. It has happened twice this week.,Database
+DAT-08,"Hello, SQL error when inserting rows into the invoice table. We have a client deadline today. It has happened twice this week.",Database
+ACC-07,Good morning. MFA device was lost and the user needs a login reset. Please help as soon as possible. There is no workaround. Contact me at kavya.demosinghe@example.com or +1 202-555-0175.,Access Management
+DAT-07,"Hi team, Restore of the database backup did not complete. We have a client deadline today. This affects the whole team.",Database
+NET-11,No internet connection on the wired LAN port. Only one person is affected. There is no workaround.,Network
+DAT-04,Urgent: Replication lag on the standby database. This affects the whole team. It worked fine yesterday.,Database
+NET-05,Good morning. High packet loss on the WAN link to the branch. Please help as soon as possible. There is no workaround.,Network
+ACC-13,Good morning. Locked account after a password change. This affects the whole team. It worked fine yesterday.,Access Management
+APP-03,"Hi team, Export button in the finance application does nothing. There is no workaround. This affects the whole team. Contact me at meera.examplar@example.com or +1 202-555-0111.",Application
+HAR-13,Desktop hard drive makes a clicking noise. Please help as soon as possible. Only one person is affected. Contact me at sahan.sampleton@example.com or +1 202-555-0194.,Hardware
+NET-14,Urgent: Wi-Fi connection fails for guests in the office. It started this morning. This affects the whole team.,Database
+NET-00,"Hi team, VPN connection drops every few minutes. Only one person is affected. We have a client deadline today. Contact me at ruwan.testperson@example.com or +1 202-555-0181.",Network
+APP-07,Urgent: Report screen in the CRM application shows wrong totals. It started this morning. We have a client deadline today. Contact me at tharushi.fakeratne@example.com or +1 202-555-0107.,Application
+DAT-15,"Hello, Slow query after the database index rebuild. We have a client deadline today. There is no workaround. Contact me at imran.fakeratne@example.com or +1 202-555-0159.",Database
+NET-00,VPN connection drops every few minutes. Please help as soon as possible. It worked fine yesterday. Contact me at kavya.mockwell@example.com or +1 202-555-0133.,Network
+ACC-03,"Hi team, Account is locked after too many login attempts. It started this morning. Please help as soon as possible. Contact me at arjun.fakeratne@example.com or +1 202-555-0169.",Access Management
+HAR-11,"Hello, Headset microphone is broken. It started this morning. It worked fine yesterday.",Hardware
+APP-11,Application shows a bug in the date field on the form. It worked fine yesterday. This affects the whole team. Contact me at kavya.demosinghe@example.com or +1 202-555-0173.,Application
+DAT-00,SQL query is running very slowly on the reporting database. It started this morning. It worked fine yesterday.,Database
+DAT-10,Good morning. Stored procedure returns duplicate rows from the table. It worked fine yesterday. It has happened twice this week. Contact me at nimal.demosinghe@example.com or +1 202-555-0129.,Database
+NET-03,"Hello, DNS is not resolving internal host names. There is no workaround. Only one person is affected. Contact me at ruwan.mockwell@example.com or +1 202-555-0127.",Network
+DAT-15,Urgent: Slow query after the database index rebuild. Please help as soon as possible. It has happened twice this week.,Database
+NET-05,High packet loss on the WAN link to the branch. Please help as soon as possible. It has happened twice this week. Contact me at sahan.mockwell@example.com or +1 202-555-0115.,Network
+APP-03,Good morning. Export button in the finance application does nothing. We have a client deadline today. This affects the whole team.,Application
+HAR-10,"Hello, Laptop charger is broken. Please help as soon as possible. This affects the whole team.",Hardware
+APP-00,Good morning. Payroll application crashes when opening a report. There is no workaround. Only one person is affected.,Application
+APP-01,"Hello, Web portal shows error 500 after the new release. Only one person is affected. It has happened twice this week. Contact me at tharushi.fakeratne@example.com or +1 202-555-0199.",Application
+DAT-11,"Hello, Tablespace is full on the production database. It worked fine yesterday. We have a client deadline today.",Database
+DAT-06,"Hello, Index is missing on the customer table and the query times out. It has happened twice this week. Please help as soon as possible.",Database
+HAR-05,Desktop computer does not power on. It started this morning. Only one person is affected.,Hardware
+DAT-11,"Hi team, Tablespace is full on the production database. It has happened twice this week. Only one person is affected.",Database
+DAT-10,Good morning. Stored procedure returns duplicate rows from the table. This affects the whole team. It started this morning.,Database
+ACC-05,Urgent: Leaver account must be disabled today. It worked fine yesterday. Only one person is affected.,Access Management
+DAT-06,Index is missing on the customer table and the query times out. Only one person is affected. We have a client deadline today.,Database
+HAR-05,Desktop computer does not power on. There is no workaround. Please help as soon as possible. Contact me at nimal.sampleton@example.com or +1 202-555-0149.,Hardware
+HAR-12,"Hi team, Printer is out of toner and shows a paper tray fault. There is no workaround. It has happened twice this week.",Hardware
+ACC-00,Urgent: Password reset is needed for a locked account. Please help as soon as possible. There is no workaround. Contact me at sahan.demosinghe@example.com or +1 202-555-0121.,Access Management
+ACC-01,New starter needs access to the shared finance folder. It started this morning. Only one person is affected.,Access Management
+NET-05,Good morning. High packet loss on the WAN link to the branch. Only one person is affected. We have a client deadline today.,Network
+HAR-06,Monitor is flickering. There is no workaround. This affects the whole team. Contact me at tharushi.testperson@example.com or +1 202-555-0159.,Hardware
+ACC-06,Good morning. Password expired and the user cannot log in. It started this morning. There is no workaround.,Access Management
+HAR-11,Good morning. Headset microphone is broken. Only one person is affected. Please help as soon as possible.,Hardware
+NET-03,DNS is not resolving internal host names. It worked fine yesterday. It started this morning.,Network
+NET-04,Urgent: Switch on floor 3 is offline and the network is down. It worked fine yesterday. There is no workaround.,Network
+NET-09,Good morning. Router reboot caused a network outage at the branch. Only one person is affected. It worked fine yesterday. Contact me at nimal.demosinghe@example.com or +1 202-555-0162.,Network
+DAT-07,Urgent: Restore of the database backup did not complete. Please help as soon as possible. It has happened twice this week.,Database
+HAR-04,Urgent: Keyboard keys are stuck on the laptop. It has happened twice this week. There is no workaround.,Hardware
+NET-15,DNS lookup is slow over the VPN connection. Please help as soon as possible. We have a client deadline today. Contact me at dilini.fakeratne@example.com or +1 202-555-0186.,Network
+ACC-02,Urgent: MFA code is not accepted at login. We have a client deadline today. It worked fine yesterday.,Access Management
+NET-08,"Hello, Wi-Fi signal is weak and the connection drops in the meeting room. We have a client deadline today. Please help as soon as possible.",Network
+APP-05,HR portal shows an error when submitting a leave form. There is no workaround. This affects the whole team. Contact me at ruwan.demosinghe@example.com or +1 202-555-0137.,Application
+ACC-05,Good morning. Leaver account must be disabled today. This affects the whole team. It has happened twice this week.,Access Management
+DAT-01,Good morning. Database server is out of storage for the transaction log. It started this morning. It has happened twice this week.,Database
+APP-07,"Hello, Report screen in the CRM application shows wrong totals. It worked fine yesterday. It started this morning.",Application
+ACC-00,"Hello, Password reset is needed for a locked account. This affects the whole team. It has happened twice this week.",Access Management
+APP-10,Good morning. New release broke the checkout page on the web portal. Please help as soon as possible. There is no workaround. Contact me at meera.testperson@example.com or +1 202-555-0195.,Application
+DAT-00,SQL query is running very slowly on the reporting database. It worked fine yesterday. This affects the whole team.,Database
+APP-08,"Hi team, Invoice form in the portal does not save. Please help as soon as possible. This affects the whole team. Contact me at arjun.demosinghe@example.com or +1 202-555-0175.",Application
+APP-15,Urgent: CRM application screen freezes when saving a form. There is no workaround. This affects the whole team. Contact me at tharushi.examplar@example.com or +1 202-555-0184.,Application
+APP-09,Search feature in the web application returns an error page. Please help as soon as possible. It has happened twice this week.,Application
+APP-05,Urgent: HR portal shows an error when submitting a leave form. There is no workaround. Please help as soon as possible. Contact me at imran.mockwell@example.com or +1 202-555-0112.,Application
+APP-08,Good morning. Invoice form in the portal does not save. It started this morning. There is no workaround.,Application
+HAR-02,"Hello, Laptop battery does not charge. It started this morning. We have a client deadline today.",Hardware
+NET-05,Urgent: High packet loss on the WAN link to the branch. It worked fine yesterday. It started this morning.,Network
+APP-13,"Hello, Finance portal throws an error when exporting a report. It started this morning. We have a client deadline today.",Application
+APP-06,Good morning. The app crashes on start after the latest release. Only one person is affected. It worked fine yesterday.,Application
+ACC-13,Locked account after a password change. There is no workaround. Only one person is affected. Contact me at nimal.sampleton@example.com or +1 202-555-0173.,Access Management
+DAT-12,Urgent: Query on the orders table causes blocking locks. It has happened twice this week. It worked fine yesterday.,Database
+HAR-15,Urgent: Second monitor stays black when plugged into the laptop. It worked fine yesterday. We have a client deadline today.,Database
+DAT-11,Good morning. Tablespace is full on the production database. There is no workaround. This affects the whole team.,Database
+NET-14,"Hello, Wi-Fi connection fails for guests in the office. Please help as soon as possible. This affects the whole team. Contact me at sahan.sampleton@example.com or +1 202-555-0106.",Network
+APP-10,Good morning. New release broke the checkout page on the web portal. It worked fine yesterday. It has happened twice this week. Contact me at kavya.testperson@example.com or +1 202-555-0135.,Application
+APP-11,"Hi team, Application shows a bug in the date field on the form. This affects the whole team. Only one person is affected. Contact me at imran.mockwell@example.com or +1 202-555-0125.",Application
+APP-13,Urgent: Finance portal throws an error when exporting a report. This affects the whole team. It has happened twice this week.,Application
+ACC-15,New user account cannot log in with MFA. Please help as soon as possible. It has happened twice this week.,Access Management
+NET-15,"Hello, DNS lookup is slow over the VPN connection. We have a client deadline today. There is no workaround.",Network
+HAR-02,Urgent: Laptop battery does not charge. There is no workaround. We have a client deadline today.,Hardware
+HAR-09,"Hello, Mouse and keyboard are not detected by the docking station. We have a client deadline today. There is no workaround.",Hardware
+APP-06,"Hello, The app crashes on start after the latest release. It has happened twice this week. It worked fine yesterday. Contact me at kavya.fakeratne@example.com or +1 202-555-0108.",Application
+APP-15,"Hello, CRM application screen freezes when saving a form. We have a client deadline today. Please help as soon as possible.",Application
+APP-14,"Hi team, Upload feature in the mobile app crashes. Please help as soon as possible. There is no workaround.",Application
+NET-03,"Hello, DNS is not resolving internal host names. This affects the whole team. Please help as soon as possible.",Network
+HAR-02,"Hello, Laptop battery does not charge. It started this morning. Only one person is affected.",Hardware
+DAT-01,Database server is out of storage for the transaction log. Please help as soon as possible. There is no workaround. Contact me at nimal.mockwell@example.com or +1 202-555-0182.,Database
+APP-03,Good morning. Export button in the finance application does nothing. Only one person is affected. There is no workaround.,Application
+HAR-02,Good morning. Laptop battery does not charge. There is no workaround. This affects the whole team.,Hardware
+HAR-10,"Hello, Laptop charger is broken. Only one person is affected. We have a client deadline today.",Hardware
+NET-03,"Hi team, DNS is not resolving internal host names. Please help as soon as possible. Only one person is affected. Contact me at sahan.demosinghe@example.com or +1 202-555-0116.",Network
+APP-02,Urgent: Mobile app freezes on the payment screen. Only one person is affected. Please help as soon as possible. Contact me at ruwan.sampleton@example.com or +1 202-555-0110.,Application
+APP-04,Urgent: Application page is blank after the update. It started this morning. There is no workaround.,Application
+DAT-07,"Hello, Restore of the database backup did not complete. It started this morning. There is no workaround.",Database
+NET-01,"Hello, Cannot connect to the office Wi-Fi. Please help as soon as possible. We have a client deadline today. Contact me at imran.testperson@example.com or +1 202-555-0146.",Network
+APP-08,Good morning. Invoice form in the portal does not save. Please help as soon as possible. Only one person is affected.,Application
+HAR-10,Laptop charger is broken. There is no workaround. It started this morning.,Hardware
+NET-11,"Hello, No internet connection on the wired LAN port. It has happened twice this week. It worked fine yesterday. Contact me at meera.demosinghe@example.com or +1 202-555-0192.",Network
+HAR-02,"Hello, Laptop battery does not charge. We have a client deadline today. There is no workaround. Contact me at arjun.mockwell@example.com or +1 202-555-0141.",Hardware
+ACC-06,Urgent: Password expired and the user cannot log in. It worked fine yesterday. Please help as soon as possible. Contact me at ruwan.fakeratne@example.com or +1 202-555-0184.,Access Management
+APP-05,Good morning. HR portal shows an error when submitting a leave form. It started this morning. Only one person is affected.,Application
+NET-06,"Hello, Firewall is blocking traffic to the partner network. We have a client deadline today. There is no workaround. Contact me at meera.mockwell@example.com or +1 202-555-0155.",Network
+ACC-14,"Hi team, Request for admin permission on a shared mailbox. Only one person is affected. Please help as soon as possible. Contact me at meera.fakeratne@example.com or +1 202-555-0161.",Access Management
+ACC-03,Good morning. Account is locked after too many login attempts. It worked fine yesterday. We have a client deadline today.,Access Management
+APP-01,"Hi team, Web portal shows error 500 after the new release. It started this morning. We have a client deadline today. Contact me at imran.examplar@example.com or +1 202-555-0123.",Application
+ACC-10,Good morning. Single sign-on login fails for one user account. Only one person is affected. We have a client deadline today.,Access Management
+DAT-04,"Hello, Replication lag on the standby database. There is no workaround. This affects the whole team. Contact me at nimal.sampleton@example.com or +1 202-555-0130.",Database
+DAT-03,Urgent: Nightly database backup failed. It started this morning. This affects the whole team. Contact me at kavya.fakeratne@example.com or +1 202-555-0143.,Database
+ACC-10,"Hello, Single sign-on login fails for one user account. There is no workaround. Please help as soon as possible.",Access Management
+APP-02,Good morning. Mobile app freezes on the payment screen. This affects the whole team. There is no workaround.,Application
+APP-04,"Hi team, Application page is blank after the update. This affects the whole team. Only one person is affected.",Application
+ACC-04,Good morning. User needs permission to the HR group. We have a client deadline today. This affects the whole team.,Access Management
+NET-06,Urgent: Firewall is blocking traffic to the partner network. There is no workaround. Please help as soon as possible. Contact me at dilini.examplar@example.com or +1 202-555-0156.,Network
+APP-01,"Hi team, Web portal shows error 500 after the new release. We have a client deadline today. It worked fine yesterday. Contact me at arjun.fakeratne@example.com or +1 202-555-0107.",Application
+APP-14,"Hi team, Upload feature in the mobile app crashes. This affects the whole team. It worked fine yesterday. Contact me at arjun.testperson@example.com or +1 202-555-0153.",Application
+DAT-01,"Hello, Database server is out of storage for the transaction log. We have a client deadline today. It started this morning.",Database
+APP-04,"Hi team, Application page is blank after the update. There is no workaround. It worked fine yesterday. Contact me at imran.examplar@example.com or +1 202-555-0175.",Application
+ACC-08,"Hi team, Role change requires new access permission. There is no workaround. Please help as soon as possible. Contact me at ruwan.sampleton@example.com or +1 202-555-0194.",Access Management
+NET-06,Good morning. Firewall is blocking traffic to the partner network. It started this morning. It worked fine yesterday.,Network
+APP-14,Good morning. Upload feature in the mobile app crashes. It has happened twice this week. It worked fine yesterday. Contact me at meera.mockwell@example.com or +1 202-555-0161.,Application
+APP-00,Urgent: Payroll application crashes when opening a report. It worked fine yesterday. It has happened twice this week. Contact me at tharushi.fakeratne@example.com or +1 202-555-0114.,Application
+DAT-01,Urgent: Database server is out of storage for the transaction log. Only one person is affected. It has happened twice this week.,Database
+APP-14,Urgent: Upload feature in the mobile app crashes. Please help as soon as possible. It worked fine yesterday.,Application
+NET-02,"Hi team, Network is very slow in the branch office. We have a client deadline today. It has happened twice this week.",Network
+NET-13,Urgent: DHCP is not giving an IP address on the office network. This affects the whole team. Please help as soon as possible. Contact me at priya.mockwell@example.com or +1 202-555-0156.,Network
+APP-03,Export button in the finance application does nothing. This affects the whole team. Only one person is affected.,Application
+DAT-10,Good morning. Stored procedure returns duplicate rows from the table. Please help as soon as possible. This affects the whole team.,Database
+APP-11,Good morning. Application shows a bug in the date field on the form. Only one person is affected. Please help as soon as possible. Contact me at tharushi.fakeratne@example.com or +1 202-555-0147.,Application
+NET-06,Urgent: Firewall is blocking traffic to the partner network. Please help as soon as possible. It started this morning.,Network
+NET-10,Good morning. Network latency is high between the two offices. There is no workaround. It started this morning.,Network
+NET-06,Good morning. Firewall is blocking traffic to the partner network. It started this morning. Please help as soon as possible.,Network
+ACC-11,"Hello, Contractor account needs an access extension. There is no workaround. Only one person is affected. Contact me at tharushi.demosinghe@example.com or +1 202-555-0119.",Access Management
+DAT-14,Schema migration left the database table locked. It has happened twice this week. We have a client deadline today. Contact me at sahan.mockwell@example.com or +1 202-555-0110.,Database
+ACC-13,"Hello, Locked account after a password change. It started this morning. It has happened twice this week. Contact me at tharushi.sampleton@example.com or +1 202-555-0193.",Access Management
+DAT-06,Good morning. Index is missing on the customer table and the query times out. Only one person is affected. Please help as soon as possible. Contact me at meera.demosinghe@example.com or +1 202-555-0156.,Database
+APP-12,Urgent: Dashboard page in the app does not load after the update. It has happened twice this week. It started this morning.,Application
+DAT-08,Good morning. SQL error when inserting rows into the invoice table. Please help as soon as possible. Only one person is affected.,Database
+ACC-03,"Hello, Account is locked after too many login attempts. Only one person is affected. There is no workaround. Contact me at kavya.demosinghe@example.com or +1 202-555-0157.",Access Management
+DAT-06,Urgent: Index is missing on the customer table and the query times out. We have a client deadline today. It worked fine yesterday. Contact me at priya.examplar@example.com or +1 202-555-0165.,Database
+APP-12,"Hi team, Dashboard page in the app does not load after the update. We have a client deadline today. This affects the whole team.",Application
+DAT-03,Urgent: Nightly database backup failed. We have a client deadline today. This affects the whole team.,Database
+ACC-04,"Hi team, User needs permission to the HR group. This affects the whole team. Please help as soon as possible. Contact me at ruwan.demosinghe@example.com or +1 202-555-0146.",Access Management
+DAT-05,"Hi team, Database connection pool is exhausted. Please help as soon as possible. It has happened twice this week. Contact me at ruwan.sampleton@example.com or +1 202-555-0125.",Database
+ACC-01,Urgent: New starter needs access to the shared finance folder. There is no workaround. This affects the whole team.,Access Management
+NET-07,Good morning. VPN client cannot reach the gateway. It has happened twice this week. It started this morning.,Network
+HAR-05,Urgent: Desktop computer does not power on. Please help as soon as possible. It worked fine yesterday.,Hardware
+ACC-15,New user account cannot log in with MFA. It worked fine yesterday. It started this morning. Contact me at tharushi.fakeratne@example.com or +1 202-555-0164.,Access Management
+ACC-05,"Hello, Leaver account must be disabled today. It has happened twice this week. Only one person is affected. Contact me at dilini.testperson@example.com or +1 202-555-0120.",Access Management
+DAT-07,Restore of the database backup did not complete. It started this morning. Please help as soon as possible. Contact me at nimal.testperson@example.com or +1 202-555-0160.,Database
+ACC-08,Urgent: Role change requires new access permission. We have a client deadline today. It started this morning. Contact me at nimal.examplar@example.com or +1 202-555-0186.,Access Management
+HAR-08,Laptop fan is loud and the device overheats. There is no workaround. It has happened twice this week. Contact me at priya.demosinghe@example.com or +1 202-555-0106.,Hardware
+ACC-10,Good morning. Single sign-on login fails for one user account. It worked fine yesterday. Only one person is affected. Contact me at priya.fakeratne@example.com or +1 202-555-0102.,Access Management
+ACC-08,Good morning. Role change requires new access permission. This affects the whole team. We have a client deadline today. Contact me at sahan.mockwell@example.com or +1 202-555-0108.,Access Management
+DAT-13,SQL agent backup job failed overnight. This affects the whole team. Only one person is affected. Contact me at sahan.fakeratne@example.com or +1 202-555-0188.,Database
+HAR-06,Good morning. Monitor is flickering. It has happened twice this week. Please help as soon as possible.,Hardware
+NET-08,Good morning. Wi-Fi signal is weak and the connection drops in the meeting room. It has happened twice this week. It started this morning. Contact me at sahan.examplar@example.com or +1 202-555-0115.,Network
+NET-13,Urgent: DHCP is not giving an IP address on the office network. It worked fine yesterday. This affects the whole team. Contact me at tharushi.examplar@example.com or +1 202-555-0104.,Network
+APP-06,Urgent: The app crashes on start after the latest release. There is no workaround. It started this morning.,Application
+DAT-02,Urgent: Deadlocks reported on the orders table. There is no workaround. We have a client deadline today.,Database
+DAT-14,"Hello, Schema migration left the database table locked. It started this morning. Please help as soon as possible. Contact me at imran.sampleton@example.com or +1 202-555-0117.",Database
+HAR-14,"Hello, Laptop does not power on after a liquid spill. We have a client deadline today. It worked fine yesterday.",Hardware
+NET-12,"Hi team, Firewall rule change stopped the VPN traffic. Only one person is affected. It started this morning. Contact me at sahan.examplar@example.com or +1 202-555-0153.",Network
+DAT-11,"Hi team, Tablespace is full on the production database. Please help as soon as possible. There is no workaround. Contact me at dilini.demosinghe@example.com or +1 202-555-0157.",Database
+NET-03,"Hi team, DNS is not resolving internal host names. This affects the whole team. It has happened twice this week. Contact me at imran.fakeratne@example.com or +1 202-555-0123.",Network
+NET-14,"Hi team, Wi-Fi connection fails for guests in the office. It worked fine yesterday. We have a client deadline today.",Network
+HAR-13,Good morning. Desktop hard drive makes a clicking noise. There is no workaround. It started this morning. Contact me at dilini.fakeratne@example.com or +1 202-555-0154.,Hardware
+DAT-02,"Hi team, Deadlocks reported on the orders table. It started this morning. Only one person is affected.",Database
+APP-06,Urgent: The app crashes on start after the latest release. It worked fine yesterday. Please help as soon as possible.,Application
+DAT-06,Good morning. Index is missing on the customer table and the query times out. We have a client deadline today. It worked fine yesterday.,Database
+APP-01,"Hello, Web portal shows error 500 after the new release. It started this morning. It has happened twice this week. Contact me at meera.mockwell@example.com or +1 202-555-0123.",Application
+NET-02,"Hello, Network is very slow in the branch office. This affects the whole team. There is no workaround.",Network
+ACC-01,New starter needs access to the shared finance folder. This affects the whole team. Please help as soon as possible. Contact me at sahan.fakeratne@example.com or +1 202-555-0179.,Access Management
+ACC-13,"Hello, Locked account after a password change. Please help as soon as possible. It worked fine yesterday.",Access Management
+HAR-12,Printer is out of toner and shows a paper tray fault. It has happened twice this week. We have a client deadline today.,Hardware
+NET-04,"Hi team, Switch on floor 3 is offline and the network is down. Please help as soon as possible. Only one person is affected.",Network
+HAR-06,Good morning. Monitor is flickering. It started this morning. There is no workaround.,Hardware
+NET-03,Urgent: DNS is not resolving internal host names. Only one person is affected. This affects the whole team.,Network
+HAR-04,Good morning. Keyboard keys are stuck on the laptop. It worked fine yesterday. Please help as soon as possible. Contact me at imran.demosinghe@example.com or +1 202-555-0166.,Hardware
+ACC-02,"Hello, MFA code is not accepted at login. Only one person is affected. It worked fine yesterday.",Access Management
+APP-14,"Hello, Upload feature in the mobile app crashes. It started this morning. We have a client deadline today.",Application
+HAR-00,Urgent: Laptop screen is cracked. Only one person is affected. It started this morning.,Database
+NET-12,Urgent: Firewall rule change stopped the VPN traffic. We have a client deadline today. Please help as soon as possible. Contact me at dilini.fakeratne@example.com or +1 202-555-0132.,Network
+NET-02,"Hello, Network is very slow in the branch office. It worked fine yesterday. Only one person is affected.",Network
+NET-11,Good morning. No internet connection on the wired LAN port. We have a client deadline today. It worked fine yesterday.,Network
+ACC-11,Urgent: Contractor account needs an access extension. There is no workaround. Please help as soon as possible.,Access Management
+ACC-02,MFA code is not accepted at login. It started this morning. This affects the whole team.,Access Management
+DAT-06,Urgent: Index is missing on the customer table and the query times out. This affects the whole team. There is no workaround. Contact me at dilini.fakeratne@example.com or +1 202-555-0176.,Database
+NET-03,"Hello, DNS is not resolving internal host names. This affects the whole team. Please help as soon as possible. Contact me at priya.examplar@example.com or +1 202-555-0106.",Network
+HAR-09,Good morning. Mouse and keyboard are not detected by the docking station. We have a client deadline today. Please help as soon as possible.,Hardware
+DAT-15,Good morning. Slow query after the database index rebuild. Please help as soon as possible. It started this morning.,Database
+NET-08,"Hello, Wi-Fi signal is weak and the connection drops in the meeting room. It started this morning. Only one person is affected. Contact me at sahan.testperson@example.com or +1 202-555-0161.",Network
+ACC-11,"Hello, Contractor account needs an access extension. It has happened twice this week. It started this morning.",Access Management
+NET-15,"Hi team, DNS lookup is slow over the VPN connection. It has happened twice this week. Please help as soon as possible.",Network
+NET-12,Firewall rule change stopped the VPN traffic. This affects the whole team. It started this morning.,Network
+ACC-08,"Hi team, Role change requires new access permission. Please help as soon as possible. We have a client deadline today.",Access Management
+HAR-10,"Hello, Laptop charger is broken. It has happened twice this week. It worked fine yesterday.",Hardware
+NET-14,Wi-Fi connection fails for guests in the office. This affects the whole team. We have a client deadline today.,Network
+DAT-12,"Hi team, Query on the orders table causes blocking locks. We have a client deadline today. It started this morning. Contact me at meera.demosinghe@example.com or +1 202-555-0172.",Database
+DAT-05,"Hello, Database connection pool is exhausted. Only one person is affected. This affects the whole team. Contact me at imran.sampleton@example.com or +1 202-555-0191.",Database
+DAT-05,Urgent: Database connection pool is exhausted. Please help as soon as possible. There is no workaround. Contact me at tharushi.testperson@example.com or +1 202-555-0169.,Database
+APP-15,Good morning. CRM application screen freezes when saving a form. We have a client deadline today. There is no workaround. Contact me at priya.testperson@example.com or +1 202-555-0186.,Application
+NET-08,Urgent: Wi-Fi signal is weak and the connection drops in the meeting room. This affects the whole team. Please help as soon as possible.,Network
+APP-12,"Hello, Dashboard page in the app does not load after the update. Only one person is affected. We have a client deadline today.",Application
+HAR-08,"Hi team, Laptop fan is loud and the device overheats. There is no workaround. Please help as soon as possible.",Hardware
+NET-04,Good morning. Switch on floor 3 is offline and the network is down. This affects the whole team. There is no workaround. Contact me at tharushi.fakeratne@example.com or +1 202-555-0188.,Network
+HAR-01,Good morning. Printer on floor 2 has a paper jam. It started this morning. Only one person is affected. Contact me at meera.mockwell@example.com or +1 202-555-0104.,Hardware
+NET-04,Urgent: Switch on floor 3 is offline and the network is down. It started this morning. Please help as soon as possible.,Network
+DAT-08,"Hi team, SQL error when inserting rows into the invoice table. It has happened twice this week. This affects the whole team. Contact me at meera.demosinghe@example.com or +1 202-555-0191.",Database
+NET-13,Urgent: DHCP is not giving an IP address on the office network. We have a client deadline today. This affects the whole team.,Network
+APP-07,"Hi team, Report screen in the CRM application shows wrong totals. It has happened twice this week. We have a client deadline today.",Application
+APP-06,"Hi team, The app crashes on start after the latest release. There is no workaround. We have a client deadline today. Contact me at arjun.testperson@example.com or +1 202-555-0115.",Application
+APP-05,Urgent: HR portal shows an error when submitting a leave form. Only one person is affected. It has happened twice this week.,Application
+NET-13,"Hello, DHCP is not giving an IP address on the office network. It started this morning. We have a client deadline today.",Network
+NET-00,Urgent: VPN connection drops every few minutes. This affects the whole team. Only one person is affected.,Network
+DAT-09,Urgent: Database replication has stopped. This affects the whole team. There is no workaround. Contact me at tharushi.sampleton@example.com or +1 202-555-0177.,Database
+APP-06,"Hi team, The app crashes on start after the latest release. Only one person is affected. There is no workaround. Contact me at tharushi.demosinghe@example.com or +1 202-555-0198.",Application
+ACC-05,Leaver account must be disabled today. Please help as soon as possible. This affects the whole team.,Access Management
+HAR-09,"Hi team, Mouse and keyboard are not detected by the docking station. This affects the whole team. There is no workaround.",Hardware
+NET-11,Good morning. No internet connection on the wired LAN port. It worked fine yesterday. Please help as soon as possible.,Network
+DAT-01,Good morning. Database server is out of storage for the transaction log. Please help as soon as possible. This affects the whole team. Contact me at imran.testperson@example.com or +1 202-555-0123.,Database
+DAT-05,Urgent: Database connection pool is exhausted. Only one person is affected. It has happened twice this week.,Database
+ACC-04,User needs permission to the HR group. This affects the whole team. It worked fine yesterday.,Access Management
+DAT-02,"Hi team, Deadlocks reported on the orders table. We have a client deadline today. Only one person is affected. Contact me at sahan.mockwell@example.com or +1 202-555-0137.",Database
+DAT-12,"Hi team, Query on the orders table causes blocking locks. Only one person is affected. Please help as soon as possible.",Database
+APP-09,"Hello, Search feature in the web application returns an error page. It worked fine yesterday. Only one person is affected. Contact me at ruwan.testperson@example.com or +1 202-555-0148.",Application
+ACC-07,"Hi team, MFA device was lost and the user needs a login reset. This affects the whole team. It started this morning. Contact me at dilini.fakeratne@example.com or +1 202-555-0100.",Access Management
+HAR-00,Laptop screen is cracked. It worked fine yesterday. It has happened twice this week.,Hardware
+DAT-06,"Hello, Index is missing on the customer table and the query times out. This affects the whole team. It worked fine yesterday. Contact me at tharushi.demosinghe@example.com or +1 202-555-0117.",Database
+ACC-06,Password expired and the user cannot log in. Only one person is affected. This affects the whole team.,Access Management
+NET-07,Urgent: VPN client cannot reach the gateway. We have a client deadline today. Please help as soon as possible. Contact me at imran.testperson@example.com or +1 202-555-0183.,Network
+APP-14,"Hi team, Upload feature in the mobile app crashes. There is no workaround. It started this morning. Contact me at kavya.demosinghe@example.com or +1 202-555-0106.",Application
+NET-04,"Hi team, Switch on floor 3 is offline and the network is down. It worked fine yesterday. It started this morning. Contact me at dilini.testperson@example.com or +1 202-555-0108.",Network
+HAR-14,Urgent: Laptop does not power on after a liquid spill. We have a client deadline today. It has happened twice this week. Contact me at dilini.sampleton@example.com or +1 202-555-0161.,Hardware
+HAR-01,Good morning. Printer on floor 2 has a paper jam. We have a client deadline today. Please help as soon as possible.,Hardware
+DAT-13,Good morning. SQL agent backup job failed overnight. It worked fine yesterday. We have a client deadline today.,Database
+ACC-07,Good morning. MFA device was lost and the user needs a login reset. It worked fine yesterday. It has happened twice this week.,Access Management
+DAT-09,Urgent: Database replication has stopped. It started this morning. Please help as soon as possible.,Database
+HAR-03,"Hello, Docking station does not detect the monitor. It has happened twice this week. It started this morning.",Hardware
+DAT-11,"Hi team, Tablespace is full on the production database. We have a client deadline today. It started this morning.",Database
+NET-10,Network latency is high between the two offices. It has happened twice this week. There is no workaround. Contact me at priya.fakeratne@example.com or +1 202-555-0196.,Network
+ACC-01,"Hi team, New starter needs access to the shared finance folder. Please help as soon as possible. It has happened twice this week. Contact me at arjun.testperson@example.com or +1 202-555-0180.",Access Management
+APP-12,Urgent: Dashboard page in the app does not load after the update. Only one person is affected. There is no workaround. Contact me at imran.sampleton@example.com or +1 202-555-0195.,Application
+DAT-12,Good morning. Query on the orders table causes blocking locks. Please help as soon as possible. It started this morning. Contact me at ruwan.mockwell@example.com or +1 202-555-0165.,Database
+APP-07,Urgent: Report screen in the CRM application shows wrong totals. It started this morning. It has happened twice this week.,Application
+HAR-04,Urgent: Keyboard keys are stuck on the laptop. This affects the whole team. It started this morning.,Hardware
+ACC-05,Good morning. Leaver account must be disabled today. There is no workaround. It worked fine yesterday.,Access Management
+NET-15,Urgent: DNS lookup is slow over the VPN connection. Please help as soon as possible. This affects the whole team.,Network
+HAR-09,Urgent: Mouse and keyboard are not detected by the docking station. Only one person is affected. This affects the whole team. Contact me at nimal.examplar@example.com or +1 202-555-0151.,Hardware
+HAR-05,Urgent: Desktop computer does not power on. Only one person is affected. This affects the whole team.,Hardware
+HAR-06,Good morning. Monitor is flickering. Please help as soon as possible. It has happened twice this week.,Hardware
+DAT-00,Good morning. SQL query is running very slowly on the reporting database. It started this morning. Only one person is affected. Contact me at tharushi.examplar@example.com or +1 202-555-0190.,Database
+NET-14,Good morning. Wi-Fi connection fails for guests in the office. Only one person is affected. This affects the whole team. Contact me at kavya.mockwell@example.com or +1 202-555-0118.,Network
+DAT-10,"Hello, Stored procedure returns duplicate rows from the table. It started this morning. Please help as soon as possible.",Database
+ACC-07,"Hi team, MFA device was lost and the user needs a login reset. This affects the whole team. It worked fine yesterday.",Access Management
+HAR-04,"Hello, Keyboard keys are stuck on the laptop. It worked fine yesterday. Only one person is affected.",Hardware
+ACC-14,"Hi team, Request for admin permission on a shared mailbox. It worked fine yesterday. Only one person is affected. Contact me at kavya.testperson@example.com or +1 202-555-0184.",Access Management
+DAT-15,Good morning. Slow query after the database index rebuild. There is no workaround. It has happened twice this week.,Database
+ACC-00,"Hi team, Password reset is needed for a locked account. It started this morning. It has happened twice this week.",Access Management
+NET-14,Good morning. Wi-Fi connection fails for guests in the office. Only one person is affected. It started this morning.,Network
+ACC-13,"Hello, Locked account after a password change. It has happened twice this week. It started this morning.",Access Management
+APP-03,"Hello, Export button in the finance application does nothing. It has happened twice this week. It worked fine yesterday.",Access Management
+NET-05,Good morning. High packet loss on the WAN link to the branch. It worked fine yesterday. Please help as soon as possible.,Network
+HAR-10,Laptop charger is broken. This affects the whole team. Please help as soon as possible. Contact me at arjun.examplar@example.com or +1 202-555-0119.,Hardware
+APP-15,"Hello, CRM application screen freezes when saving a form. We have a client deadline today. Please help as soon as possible.",Application
+ACC-04,User needs permission to the HR group. Please help as soon as possible. Only one person is affected.,Access Management
+NET-02,Network is very slow in the branch office. This affects the whole team. We have a client deadline today.,Network
+ACC-04,Good morning. User needs permission to the HR group. Please help as soon as possible. This affects the whole team. Contact me at arjun.examplar@example.com or +1 202-555-0162.,Access Management
+ACC-08,"Hello, Role change requires new access permission. It started this morning. We have a client deadline today. Contact me at sahan.testperson@example.com or +1 202-555-0127.",Access Management
+APP-00,Payroll application crashes when opening a report. It started this morning. There is no workaround. Contact me at kavya.fakeratne@example.com or +1 202-555-0158.,Application
+NET-15,Urgent: DNS lookup is slow over the VPN connection. It started this morning. It has happened twice this week. Contact me at kavya.examplar@example.com or +1 202-555-0171.,Network
+APP-14,Urgent: Upload feature in the mobile app crashes. Only one person is affected. It worked fine yesterday. Contact me at priya.testperson@example.com or +1 202-555-0125.,Application
+HAR-08,"Hello, Laptop fan is loud and the device overheats. There is no workaround. Please help as soon as possible. Contact me at nimal.testperson@example.com or +1 202-555-0174.",Hardware
+HAR-07,Urgent: Printer prints blank pages. We have a client deadline today. Only one person is affected.,Access Management
+HAR-14,Laptop does not power on after a liquid spill. It has happened twice this week. We have a client deadline today.,Hardware
+DAT-05,Database connection pool is exhausted. It started this morning. It worked fine yesterday. Contact me at tharushi.sampleton@example.com or +1 202-555-0122.,Database
+HAR-10,"Hi team, Laptop charger is broken. Only one person is affected. It started this morning.",Hardware
+HAR-10,Laptop charger is broken. There is no workaround. We have a client deadline today.,Hardware
+NET-02,Urgent: Network is very slow in the branch office. Only one person is affected. It has happened twice this week. Contact me at kavya.testperson@example.com or +1 202-555-0185.,Network
+ACC-13,Good morning. Locked account after a password change. Please help as soon as possible. It worked fine yesterday.,Access Management
+ACC-07,MFA device was lost and the user needs a login reset. It has happened twice this week. Only one person is affected.,Access Management
+HAR-08,Urgent: Laptop fan is loud and the device overheats. It started this morning. It has happened twice this week. Contact me at kavya.demosinghe@example.com or +1 202-555-0132.,Network
+DAT-07,Good morning. Restore of the database backup did not complete. Please help as soon as possible. We have a client deadline today. Contact me at dilini.testperson@example.com or +1 202-555-0188.,Database
+DAT-04,"Hello, Replication lag on the standby database. It has happened twice this week. It worked fine yesterday. Contact me at tharushi.demosinghe@example.com or +1 202-555-0154.",Database
+DAT-04,"Hello, Replication lag on the standby database. It worked fine yesterday. There is no workaround.",Database
+DAT-08,"Hello, SQL error when inserting rows into the invoice table. It has happened twice this week. It started this morning. Contact me at tharushi.demosinghe@example.com or +1 202-555-0186.",Database
+APP-15,"Hi team, CRM application screen freezes when saving a form. Only one person is affected. It worked fine yesterday.",Application
+ACC-08,"Hello, Role change requires new access permission. Please help as soon as possible. We have a client deadline today.",Access Management
+HAR-01,Urgent: Printer on floor 2 has a paper jam. There is no workaround. Please help as soon as possible.,Hardware
+APP-08,"Hello, Invoice form in the portal does not save. Please help as soon as possible. This affects the whole team. Contact me at arjun.testperson@example.com or +1 202-555-0184.",Application
+APP-07,"Hi team, Report screen in the CRM application shows wrong totals. Only one person is affected. There is no workaround.",Application
+DAT-12,Good morning. Query on the orders table causes blocking locks. It started this morning. It worked fine yesterday.,Database
+HAR-08,"Hello, Laptop fan is loud and the device overheats. It has happened twice this week. There is no workaround. Contact me at kavya.examplar@example.com or +1 202-555-0143.",Hardware
+HAR-11,Headset microphone is broken. This affects the whole team. Please help as soon as possible. Contact me at priya.sampleton@example.com or +1 202-555-0183.,Network
+APP-09,Good morning. Search feature in the web application returns an error page. Only one person is affected. It started this morning.,Application
+DAT-04,Good morning. Replication lag on the standby database. This affects the whole team. It has happened twice this week. Contact me at sahan.demosinghe@example.com or +1 202-555-0157.,Database
+HAR-09,Mouse and keyboard are not detected by the docking station. Only one person is affected. Please help as soon as possible.,Hardware
+DAT-14,Schema migration left the database table locked. This affects the whole team. There is no workaround. Contact me at imran.mockwell@example.com or +1 202-555-0111.,Database
+HAR-15,Good morning. Second monitor stays black when plugged into the laptop. Only one person is affected. This affects the whole team. Contact me at kavya.sampleton@example.com or +1 202-555-0122.,Hardware
+HAR-01,"Hi team, Printer on floor 2 has a paper jam. It started this morning. There is no workaround. Contact me at arjun.mockwell@example.com or +1 202-555-0168.",Hardware
+APP-09,"Hello, Search feature in the web application returns an error page. There is no workaround. Only one person is affected. Contact me at meera.fakeratne@example.com or +1 202-555-0100.",Application
+ACC-15,New user account cannot log in with MFA. Only one person is affected. Please help as soon as possible. Contact me at sahan.sampleton@example.com or +1 202-555-0179.,Access Management
+ACC-01,"Hello, New starter needs access to the shared finance folder. It has happened twice this week. It worked fine yesterday.",Network
+DAT-14,"Hi team, Schema migration left the database table locked. Please help as soon as possible. It has happened twice this week.",Database
+ACC-09,"Hi team, Access denied when opening the shared folder. It has happened twice this week. We have a client deadline today.",Access Management
+NET-12,Urgent: Firewall rule change stopped the VPN traffic. It has happened twice this week. It worked fine yesterday. Contact me at arjun.fakeratne@example.com or +1 202-555-0161.,Network
+APP-01,"Hello, Web portal shows error 500 after the new release. There is no workaround. We have a client deadline today.",Application
+ACC-10,Urgent: Single sign-on login fails for one user account. There is no workaround. Only one person is affected.,Access Management
+DAT-12,"Hello, Query on the orders table causes blocking locks. We have a client deadline today. There is no workaround.",Database
+HAR-04,"Hello, Keyboard keys are stuck on the laptop. This affects the whole team. Only one person is affected.",Hardware
+HAR-05,Good morning. Desktop computer does not power on. This affects the whole team. There is no workaround.,Hardware
+APP-09,"Hello, Search feature in the web application returns an error page. There is no workaround. Only one person is affected. Contact me at ruwan.examplar@example.com or +1 202-555-0126.",Application
+NET-01,Good morning. Cannot connect to the office Wi-Fi. This affects the whole team. Please help as soon as possible.,Network
+DAT-03,Nightly database backup failed. It worked fine yesterday. There is no workaround.,Database
+HAR-13,"Hi team, Desktop hard drive makes a clicking noise. There is no workaround. Only one person is affected. Contact me at meera.sampleton@example.com or +1 202-555-0117.",Hardware
+ACC-12,"Hi team, User was removed from the permission group by mistake. Only one person is affected. There is no workaround.",Access Management
+APP-04,Urgent: Application page is blank after the update. It worked fine yesterday. It has happened twice this week.,Application
+NET-13,DHCP is not giving an IP address on the office network. We have a client deadline today. It has happened twice this week. Contact me at tharushi.testperson@example.com or +1 202-555-0158.,Network
+DAT-03,"Hello, Nightly database backup failed. It worked fine yesterday. This affects the whole team.",Database
+HAR-11,"Hello, Headset microphone is broken. There is no workaround. Please help as soon as possible.",Hardware
+ACC-06,Good morning. Password expired and the user cannot log in. Please help as soon as possible. It has happened twice this week. Contact me at ruwan.fakeratne@example.com or +1 202-555-0187.,Access Management
+APP-07,Good morning. Report screen in the CRM application shows wrong totals. There is no workaround. This affects the whole team. Contact me at priya.mockwell@example.com or +1 202-555-0154.,Application
+ACC-02,MFA code is not accepted at login. It started this morning. It worked fine yesterday. Contact me at kavya.testperson@example.com or +1 202-555-0109.,Access Management
+HAR-12,Urgent: Printer is out of toner and shows a paper tray fault. It started this morning. We have a client deadline today. Contact me at arjun.examplar@example.com or +1 202-555-0174.,Hardware
+NET-01,Good morning. Cannot connect to the office Wi-Fi. Only one person is affected. We have a client deadline today. Contact me at arjun.examplar@example.com or +1 202-555-0159.,Network
+APP-11,Good morning. Application shows a bug in the date field on the form. Please help as soon as possible. It started this morning. Contact me at tharushi.sampleton@example.com or +1 202-555-0133.,Application
+ACC-13,Locked account after a password change. Only one person is affected. It worked fine yesterday. Contact me at ruwan.fakeratne@example.com or +1 202-555-0127.,Access Management
+NET-00,Urgent: VPN connection drops every few minutes. We have a client deadline today. Please help as soon as possible. Contact me at arjun.demosinghe@example.com or +1 202-555-0187.,Network
+APP-13,Urgent: Finance portal throws an error when exporting a report. It has happened twice this week. We have a client deadline today.,Application
+DAT-07,Urgent: Restore of the database backup did not complete. This affects the whole team. We have a client deadline today. Contact me at sahan.mockwell@example.com or +1 202-555-0171.,Database
+APP-04,Urgent: Application page is blank after the update. It started this morning. There is no workaround. Contact me at imran.examplar@example.com or +1 202-555-0199.,Application
+ACC-04,"Hello, User needs permission to the HR group. It started this morning. It has happened twice this week.",Access Management
+ACC-03,"Hello, Account is locked after too many login attempts. This affects the whole team. It worked fine yesterday.",Access Management
+ACC-12,"Hello, User was removed from the permission group by mistake. Please help as soon as possible. It worked fine yesterday.",Access Management
+ACC-07,Urgent: MFA device was lost and the user needs a login reset. Please help as soon as possible. This affects the whole team.,Access Management
+DAT-05,Good morning. Database connection pool is exhausted. Only one person is affected. There is no workaround.,Database
+DAT-04,Replication lag on the standby database. It started this morning. We have a client deadline today.,Database
+APP-12,Good morning. Dashboard page in the app does not load after the update. It worked fine yesterday. Please help as soon as possible. Contact me at ruwan.mockwell@example.com or +1 202-555-0190.,Application
+DAT-09,Good morning. Database replication has stopped. It started this morning. This affects the whole team.,Database
+DAT-01,Database server is out of storage for the transaction log. It worked fine yesterday. We have a client deadline today.,Database
+HAR-11,"Hi team, Headset microphone is broken. It started this morning. This affects the whole team. Contact me at tharushi.examplar@example.com or +1 202-555-0192.",Hardware
+HAR-10,"Hello, Laptop charger is broken. Please help as soon as possible. It started this morning.",Hardware
+ACC-09,"Hello, Access denied when opening the shared folder. It started this morning. It worked fine yesterday. Contact me at dilini.fakeratne@example.com or +1 202-555-0141.",Access Management
+ACC-06,"Hello, Password expired and the user cannot log in. It worked fine yesterday. There is no workaround. Contact me at dilini.fakeratne@example.com or +1 202-555-0112.",Access Management
+HAR-06,Good morning. Monitor is flickering. It started this morning. This affects the whole team.,Hardware
+NET-13,Urgent: DHCP is not giving an IP address on the office network. Only one person is affected. We have a client deadline today.,Network
+HAR-11,"Hi team, Headset microphone is broken. This affects the whole team. Only one person is affected.",Hardware
+APP-00,Good morning. Payroll application crashes when opening a report. It worked fine yesterday. This affects the whole team.,Application
+ACC-01,Urgent: New starter needs access to the shared finance folder. It started this morning. It worked fine yesterday. Contact me at arjun.demosinghe@example.com or +1 202-555-0137.,Access Management
+HAR-03,Good morning. Docking station does not detect the monitor. There is no workaround. We have a client deadline today.,Hardware
+APP-10,New release broke the checkout page on the web portal. Only one person is affected. It has happened twice this week.,Application
+HAR-14,Urgent: Laptop does not power on after a liquid spill. It has happened twice this week. Only one person is affected.,Hardware
+ACC-14,Urgent: Request for admin permission on a shared mailbox. It started this morning. This affects the whole team. Contact me at sahan.testperson@example.com or +1 202-555-0145.,Access Management
+HAR-09,Urgent: Mouse and keyboard are not detected by the docking station. Please help as soon as possible. It started this morning. Contact me at meera.fakeratne@example.com or +1 202-555-0112.,Hardware
+NET-02,Network is very slow in the branch office. It worked fine yesterday. It started this morning.,Network
+NET-11,No internet connection on the wired LAN port. It started this morning. It has happened twice this week.,Network
+DAT-03,Nightly database backup failed. Please help as soon as possible. It worked fine yesterday. Contact me at sahan.demosinghe@example.com or +1 202-555-0130.,Database
+APP-10,"Hello, New release broke the checkout page on the web portal. It worked fine yesterday. This affects the whole team.",Application
+APP-09,Urgent: Search feature in the web application returns an error page. There is no workaround. We have a client deadline today. Contact me at tharushi.testperson@example.com or +1 202-555-0134.,Application
+DAT-05,Database connection pool is exhausted. Please help as soon as possible. It has happened twice this week.,Database
+HAR-09,Mouse and keyboard are not detected by the docking station. Only one person is affected. It has happened twice this week.,Hardware
+ACC-07,MFA device was lost and the user needs a login reset. It started this morning. We have a client deadline today.,Network
+APP-06,"Hi team, The app crashes on start after the latest release. We have a client deadline today. It worked fine yesterday.",Application
+HAR-13,Good morning. Desktop hard drive makes a clicking noise. This affects the whole team. There is no workaround.,Hardware
+APP-13,"Hi team, Finance portal throws an error when exporting a report. Please help as soon as possible. We have a client deadline today. Contact me at sahan.mockwell@example.com or +1 202-555-0124.",Application
+HAR-09,"Hello, Mouse and keyboard are not detected by the docking station. It worked fine yesterday. This affects the whole team. Contact me at ruwan.sampleton@example.com or +1 202-555-0157.",Hardware
+ACC-11,"Hi team, Contractor account needs an access extension. It has happened twice this week. This affects the whole team.",Access Management
+HAR-15,Urgent: Second monitor stays black when plugged into the laptop. It has happened twice this week. We have a client deadline today.,Hardware
+ACC-10,"Hello, Single sign-on login fails for one user account. It started this morning. This affects the whole team.",Access Management
+ACC-14,"Hi team, Request for admin permission on a shared mailbox. There is no workaround. It started this morning.",Access Management
+APP-02,"Hi team, Mobile app freezes on the payment screen. It started this morning. Only one person is affected. Contact me at nimal.demosinghe@example.com or +1 202-555-0141.",Application
+ACC-14,"Hello, Request for admin permission on a shared mailbox. It started this morning. There is no workaround. Contact me at priya.testperson@example.com or +1 202-555-0128.",Access Management
+DAT-07,"Hi team, Restore of the database backup did not complete. This affects the whole team. It has happened twice this week.",Database
+HAR-15,Urgent: Second monitor stays black when plugged into the laptop. We have a client deadline today. There is no workaround. Contact me at ruwan.sampleton@example.com or +1 202-555-0136.,Hardware
+ACC-02,Urgent: MFA code is not accepted at login. It has happened twice this week. This affects the whole team.,Access Management
+DAT-03,Good morning. Nightly database backup failed. There is no workaround. Please help as soon as possible. Contact me at arjun.examplar@example.com or +1 202-555-0117.,Database
+NET-10,Network latency is high between the two offices. There is no workaround. We have a client deadline today. Contact me at meera.fakeratne@example.com or +1 202-555-0166.,Network
+APP-02,Urgent: Mobile app freezes on the payment screen. Only one person is affected. It worked fine yesterday.,Application
+DAT-01,Database server is out of storage for the transaction log. It has happened twice this week. We have a client deadline today.,Database
+HAR-13,Urgent: Desktop hard drive makes a clicking noise. It has happened twice this week. Only one person is affected. Contact me at dilini.examplar@example.com or +1 202-555-0104.,Hardware
+DAT-00,Good morning. SQL query is running very slowly on the reporting database. Please help as soon as possible. It worked fine yesterday.,Database
+DAT-15,Urgent: Slow query after the database index rebuild. There is no workaround. It started this morning.,Database
+NET-05,Good morning. High packet loss on the WAN link to the branch. This affects the whole team. It started this morning. Contact me at priya.demosinghe@example.com or +1 202-555-0155.,Network
+NET-14,Good morning. Wi-Fi connection fails for guests in the office. We have a client deadline today. It has happened twice this week. Contact me at priya.testperson@example.com or +1 202-555-0184.,Network
+HAR-14,Laptop does not power on after a liquid spill. Only one person is affected. It started this morning. Contact me at meera.demosinghe@example.com or +1 202-555-0162.,Hardware
+APP-02,"Hi team, Mobile app freezes on the payment screen. It has happened twice this week. Please help as soon as possible.",Application
+APP-01,Web portal shows error 500 after the new release. There is no workaround. It started this morning. Contact me at dilini.demosinghe@example.com or +1 202-555-0111.,Application
+NET-12,"Hello, Firewall rule change stopped the VPN traffic. It started this morning. Only one person is affected.",Network
+HAR-00,"Hi team, Laptop screen is cracked. It has happened twice this week. There is no workaround.",Hardware
+NET-07,"Hi team, VPN client cannot reach the gateway. This affects the whole team. It has happened twice this week. Contact me at nimal.sampleton@example.com or +1 202-555-0116.",Network
+ACC-09,"Hello, Access denied when opening the shared folder. There is no workaround. It started this morning.",Database
+APP-05,HR portal shows an error when submitting a leave form. It worked fine yesterday. This affects the whole team.,Application
+APP-01,"Hi team, Web portal shows error 500 after the new release. Please help as soon as possible. It worked fine yesterday.",Application
+NET-08,Urgent: Wi-Fi signal is weak and the connection drops in the meeting room. There is no workaround. We have a client deadline today.,Network
+HAR-01,Good morning. Printer on floor 2 has a paper jam. It worked fine yesterday. There is no workaround. Contact me at tharushi.sampleton@example.com or +1 202-555-0194.,Hardware
+ACC-11,Contractor account needs an access extension. It started this morning. This affects the whole team.,Access Management
+HAR-02,"Hello, Laptop battery does not charge. This affects the whole team. It has happened twice this week. Contact me at sahan.mockwell@example.com or +1 202-555-0158.",Hardware
+DAT-15,"Hi team, Slow query after the database index rebuild. It started this morning. Please help as soon as possible.",Hardware
+HAR-00,Laptop screen is cracked. It has happened twice this week. Only one person is affected.,Hardware
+NET-05,Good morning. High packet loss on the WAN link to the branch. There is no workaround. We have a client deadline today. Contact me at dilini.examplar@example.com or +1 202-555-0183.,Network
+DAT-00,"Hi team, SQL query is running very slowly on the reporting database. It started this morning. It worked fine yesterday. Contact me at dilini.demosinghe@example.com or +1 202-555-0141.",Database
+APP-04,Application page is blank after the update. It has happened twice this week. Please help as soon as possible.,Application
+DAT-08,"Hi team, SQL error when inserting rows into the invoice table. This affects the whole team. It has happened twice this week.",Database
+ACC-05,"Hello, Leaver account must be disabled today. This affects the whole team. Please help as soon as possible.",Access Management
+HAR-04,"Hi team, Keyboard keys are stuck on the laptop. We have a client deadline today. Please help as soon as possible. Contact me at tharushi.mockwell@example.com or +1 202-555-0124.",Network
+DAT-03,"Hi team, Nightly database backup failed. It worked fine yesterday. Please help as soon as possible.",Database
+HAR-07,"Hi team, Printer prints blank pages. We have a client deadline today. It has happened twice this week. Contact me at arjun.mockwell@example.com or +1 202-555-0146.",Hardware
+ACC-09,Urgent: Access denied when opening the shared folder. We have a client deadline today. It has happened twice this week.,Access Management
+APP-06,The app crashes on start after the latest release. Please help as soon as possible. This affects the whole team. Contact me at tharushi.sampleton@example.com or +1 202-555-0159.,Application
+DAT-08,Urgent: SQL error when inserting rows into the invoice table. There is no workaround. Only one person is affected.,Database
+APP-00,"Hi team, Payroll application crashes when opening a report. It has happened twice this week. There is no workaround.",Application
+NET-09,"Hello, Router reboot caused a network outage at the branch. There is no workaround. We have a client deadline today. Contact me at ruwan.fakeratne@example.com or +1 202-555-0105.",Network
+HAR-03,"Hi team, Docking station does not detect the monitor. There is no workaround. Please help as soon as possible.",Hardware
+DAT-11,"Hello, Tablespace is full on the production database. We have a client deadline today. There is no workaround. Contact me at kavya.sampleton@example.com or +1 202-555-0142.",Database
+NET-07,"Hi team, VPN client cannot reach the gateway. This affects the whole team. It started this morning. Contact me at arjun.mockwell@example.com or +1 202-555-0127.",Network
+HAR-12,Printer is out of toner and shows a paper tray fault. It started this morning. Only one person is affected.,Hardware
+APP-15,Good morning. CRM application screen freezes when saving a form. There is no workaround. It worked fine yesterday.,Application
+HAR-07,"Hello, Printer prints blank pages. There is no workaround. Only one person is affected. Contact me at ruwan.mockwell@example.com or +1 202-555-0140.",Hardware
+ACC-15,"Hi team, New user account cannot log in with MFA. There is no workaround. This affects the whole team.",Access Management
+APP-10,"Hi team, New release broke the checkout page on the web portal. It has happened twice this week. It started this morning.",Application
+NET-11,Good morning. No internet connection on the wired LAN port. It has happened twice this week. It started this morning.,Network
+APP-12,"Hi team, Dashboard page in the app does not load after the update. There is no workaround. Please help as soon as possible. Contact me at dilini.demosinghe@example.com or +1 202-555-0138.",Application
+NET-09,"Hi team, Router reboot caused a network outage at the branch. It has happened twice this week. Please help as soon as possible. Contact me at kavya.sampleton@example.com or +1 202-555-0130.",Network
+APP-07,"Hi team, Report screen in the CRM application shows wrong totals. Please help as soon as possible. It worked fine yesterday.",Application
+ACC-06,"Hello, Password expired and the user cannot log in. Only one person is affected. There is no workaround. Contact me at sahan.mockwell@example.com or +1 202-555-0116.",Access Management
+DAT-10,"Hello, Stored procedure returns duplicate rows from the table. It started this morning. Please help as soon as possible.",Database
+HAR-13,"Hi team, Desktop hard drive makes a clicking noise. Only one person is affected. We have a client deadline today.",Hardware
+APP-02,Good morning. Mobile app freezes on the payment screen. We have a client deadline today. Please help as soon as possible.,Application
+DAT-03,Good morning. Nightly database backup failed. This affects the whole team. It has happened twice this week. Contact me at arjun.demosinghe@example.com or +1 202-555-0173.,Database
+ACC-13,Good morning. Locked account after a password change. It has happened twice this week. This affects the whole team. Contact me at meera.examplar@example.com or +1 202-555-0177.,Access Management
+ACC-05,"Hi team, Leaver account must be disabled today. It started this morning. It has happened twice this week.",Access Management
+HAR-06,"Hello, Monitor is flickering. There is no workaround. This affects the whole team.",Hardware
+APP-00,Payroll application crashes when opening a report. It started this morning. Please help as soon as possible. Contact me at sahan.examplar@example.com or +1 202-555-0122.,Application
+DAT-14,Urgent: Schema migration left the database table locked. It started this morning. We have a client deadline today.,Database
+NET-15,"Hello, DNS lookup is slow over the VPN connection. This affects the whole team. It has happened twice this week.",Network
+NET-09,"Hi team, Router reboot caused a network outage at the branch. It has happened twice this week. This affects the whole team.",Network
+APP-05,"Hello, HR portal shows an error when submitting a leave form. We have a client deadline today. There is no workaround. Contact me at ruwan.examplar@example.com or +1 202-555-0163.",Application
+ACC-13,Locked account after a password change. This affects the whole team. It worked fine yesterday.,Access Management
+ACC-02,MFA code is not accepted at login. Only one person is affected. Please help as soon as possible. Contact me at imran.examplar@example.com or +1 202-555-0130.,Access Management
+DAT-15,Urgent: Slow query after the database index rebuild. It worked fine yesterday. It started this morning.,Database
+HAR-06,"Hi team, Monitor is flickering. There is no workaround. It has happened twice this week. Contact me at meera.mockwell@example.com or +1 202-555-0142.",Hardware
+APP-11,Good morning. Application shows a bug in the date field on the form. Only one person is affected. There is no workaround.,Application
+DAT-02,Good morning. Deadlocks reported on the orders table. This affects the whole team. We have a client deadline today. Contact me at arjun.examplar@example.com or +1 202-555-0192.,Database
+HAR-12,"Hello, Printer is out of toner and shows a paper tray fault. It worked fine yesterday. There is no workaround. Contact me at kavya.examplar@example.com or +1 202-555-0162.",Hardware
+HAR-14,"Hello, Laptop does not power on after a liquid spill. It has happened twice this week. We have a client deadline today.",Hardware
+APP-13,Finance portal throws an error when exporting a report. It worked fine yesterday. We have a client deadline today. Contact me at nimal.testperson@example.com or +1 202-555-0170.,Application
+NET-14,"Hello, Wi-Fi connection fails for guests in the office. Please help as soon as possible. We have a client deadline today.",Network
+ACC-11,Contractor account needs an access extension. It started this morning. Only one person is affected. Contact me at meera.sampleton@example.com or +1 202-555-0181.,Access Management
+DAT-00,SQL query is running very slowly on the reporting database. Please help as soon as possible. It has happened twice this week.,Database
+DAT-02,Good morning. Deadlocks reported on the orders table. It started this morning. It worked fine yesterday. Contact me at imran.fakeratne@example.com or +1 202-555-0177.,Database
+APP-13,Good morning. Finance portal throws an error when exporting a report. It worked fine yesterday. We have a client deadline today.,Application
+NET-01,"Hello, Cannot connect to the office Wi-Fi. It worked fine yesterday. It has happened twice this week. Contact me at ruwan.examplar@example.com or +1 202-555-0128.",Network
+ACC-01,"Hello, New starter needs access to the shared finance folder. It worked fine yesterday. Only one person is affected.",Access Management
+NET-08,Good morning. Wi-Fi signal is weak and the connection drops in the meeting room. Please help as soon as possible. We have a client deadline today.,Network
+NET-05,"Hi team, High packet loss on the WAN link to the branch. It has happened twice this week. Only one person is affected.",Network
+ACC-00,Good morning. Password reset is needed for a locked account. Please help as soon as possible. It started this morning.,Access Management
+APP-11,Good morning. Application shows a bug in the date field on the form. Please help as soon as possible. It worked fine yesterday. Contact me at meera.examplar@example.com or +1 202-555-0120.,Application
+DAT-04,Good morning. Replication lag on the standby database. Please help as soon as possible. It has happened twice this week.,Database
+ACC-04,Urgent: User needs permission to the HR group. It has happened twice this week. We have a client deadline today.,Access Management
+APP-10,"Hi team, New release broke the checkout page on the web portal. It has happened twice this week. We have a client deadline today. Contact me at tharushi.testperson@example.com or +1 202-555-0177.",Application
+NET-13,DHCP is not giving an IP address on the office network. Please help as soon as possible. It has happened twice this week.,Network
+ACC-12,Urgent: User was removed from the permission group by mistake. It worked fine yesterday. This affects the whole team.,Access Management
+ACC-09,"Hi team, Access denied when opening the shared folder. There is no workaround. It worked fine yesterday. Contact me at arjun.examplar@example.com or +1 202-555-0153.",Access Management
+ACC-12,User was removed from the permission group by mistake. Only one person is affected. It worked fine yesterday.,Access Management
+HAR-10,"Hi team, Laptop charger is broken. This affects the whole team. We have a client deadline today.",Hardware
+HAR-07,Good morning. Printer prints blank pages. It worked fine yesterday. We have a client deadline today.,Hardware
+NET-07,Good morning. VPN client cannot reach the gateway. Please help as soon as possible. This affects the whole team.,Network
+ACC-08,"Hello, Role change requires new access permission. Please help as soon as possible. We have a client deadline today.",Access Management
+HAR-08,"Hello, Laptop fan is loud and the device overheats. It has happened twice this week. We have a client deadline today.",Hardware
+NET-15,Urgent: DNS lookup is slow over the VPN connection. Only one person is affected. This affects the whole team. Contact me at sahan.demosinghe@example.com or +1 202-555-0196.,Network
+HAR-04,Urgent: Keyboard keys are stuck on the laptop. Please help as soon as possible. We have a client deadline today.,Hardware
+HAR-06,"Hello, Monitor is flickering. It started this morning. It has happened twice this week. Contact me at ruwan.demosinghe@example.com or +1 202-555-0191.",Hardware
+DAT-01,Good morning. Database server is out of storage for the transaction log. It worked fine yesterday. There is no workaround. Contact me at sahan.demosinghe@example.com or +1 202-555-0176.,Database
+ACC-03,Urgent: Account is locked after too many login attempts. This affects the whole team. It has happened twice this week.,Access Management
+NET-10,Good morning. Network latency is high between the two offices. This affects the whole team. Only one person is affected. Contact me at tharushi.examplar@example.com or +1 202-555-0116.,Network
+ACC-12,Good morning. User was removed from the permission group by mistake. It has happened twice this week. It started this morning. Contact me at dilini.mockwell@example.com or +1 202-555-0193.,Access Management
+NET-00,"Hi team, VPN connection drops every few minutes. We have a client deadline today. Only one person is affected.",Network
+ACC-12,"Hello, User was removed from the permission group by mistake. Only one person is affected. There is no workaround.",Access Management
+HAR-05,"Hello, Desktop computer does not power on. Please help as soon as possible. It has happened twice this week. Contact me at kavya.sampleton@example.com or +1 202-555-0118.",Hardware
+NET-03,"Hello, DNS is not resolving internal host names. We have a client deadline today. It has happened twice this week. Contact me at kavya.testperson@example.com or +1 202-555-0144.",Network
+DAT-05,"Hello, Database connection pool is exhausted. Please help as soon as possible. Only one person is affected.",Database
+ACC-08,Role change requires new access permission. There is no workaround. It has happened twice this week. Contact me at kavya.testperson@example.com or +1 202-555-0169.,Access Management
+APP-08,"Hello, Invoice form in the portal does not save. There is no workaround. This affects the whole team. Contact me at dilini.testperson@example.com or +1 202-555-0178.",Application
+NET-05,Urgent: High packet loss on the WAN link to the branch. It started this morning. It has happened twice this week.,Network
+ACC-02,MFA code is not accepted at login. It started this morning. It worked fine yesterday.,Network
+APP-11,Urgent: Application shows a bug in the date field on the form. It worked fine yesterday. We have a client deadline today.,Application
+NET-02,"Hi team, Network is very slow in the branch office. Only one person is affected. We have a client deadline today.",Network
+NET-09,"Hello, Router reboot caused a network outage at the branch. We have a client deadline today. It worked fine yesterday.",Network
+DAT-00,Urgent: SQL query is running very slowly on the reporting database. It started this morning. Only one person is affected. Contact me at dilini.demosinghe@example.com or +1 202-555-0132.,Database
+HAR-03,Good morning. Docking station does not detect the monitor. It has happened twice this week. We have a client deadline today.,Hardware
+APP-04,Urgent: Application page is blank after the update. It worked fine yesterday. It started this morning.,Application
+APP-09,"Hi team, Search feature in the web application returns an error page. It worked fine yesterday. Only one person is affected. Contact me at nimal.mockwell@example.com or +1 202-555-0142.",Application
+NET-01,"Hello, Cannot connect to the office Wi-Fi. Only one person is affected. It worked fine yesterday.",Network
+NET-06,Good morning. Firewall is blocking traffic to the partner network. This affects the whole team. Only one person is affected.,Network
+NET-09,Urgent: Router reboot caused a network outage at the branch. It has happened twice this week. Please help as soon as possible.,Network
+APP-04,Application page is blank after the update. It has happened twice this week. This affects the whole team.,Application
+NET-06,Firewall is blocking traffic to the partner network. It worked fine yesterday. We have a client deadline today. Contact me at priya.examplar@example.com or +1 202-555-0145.,Network
+NET-11,Good morning. No internet connection on the wired LAN port. It started this morning. We have a client deadline today.,Network
+DAT-01,Urgent: Database server is out of storage for the transaction log. It started this morning. Please help as soon as possible.,Database
+NET-10,"Hi team, Network latency is high between the two offices. It has happened twice this week. There is no workaround. Contact me at dilini.examplar@example.com or +1 202-555-0152.",Network
+DAT-10,"Hello, Stored procedure returns duplicate rows from the table. There is no workaround. This affects the whole team.",Database
+DAT-03,"Hello, Nightly database backup failed. This affects the whole team. Please help as soon as possible.",Database
+NET-12,"Hi team, Firewall rule change stopped the VPN traffic. Only one person is affected. It has happened twice this week.",Network
+NET-10,"Hello, Network latency is high between the two offices. It started this morning. It worked fine yesterday. Contact me at dilini.fakeratne@example.com or +1 202-555-0198.",Network
+HAR-11,"Hi team, Headset microphone is broken. It started this morning. It has happened twice this week. Contact me at ruwan.examplar@example.com or +1 202-555-0149.",Hardware
+NET-10,Good morning. Network latency is high between the two offices. It has happened twice this week. Only one person is affected.,Network
+HAR-01,"Hello, Printer on floor 2 has a paper jam. There is no workaround. Please help as soon as possible.",Hardware
+HAR-03,Urgent: Docking station does not detect the monitor. Please help as soon as possible. We have a client deadline today.,Hardware
+NET-14,"Hello, Wi-Fi connection fails for guests in the office. It worked fine yesterday. This affects the whole team.",Network
+DAT-13,Urgent: SQL agent backup job failed overnight. It worked fine yesterday. This affects the whole team. Contact me at ruwan.demosinghe@example.com or +1 202-555-0151.,Database
+APP-12,Urgent: Dashboard page in the app does not load after the update. It has happened twice this week. There is no workaround. Contact me at meera.demosinghe@example.com or +1 202-555-0115.,Application
+ACC-02,Good morning. MFA code is not accepted at login. It worked fine yesterday. We have a client deadline today.,Access Management
+HAR-13,Urgent: Desktop hard drive makes a clicking noise. It started this morning. It worked fine yesterday.,Hardware
+HAR-06,Monitor is flickering. It has happened twice this week. There is no workaround.,Hardware
+ACC-12,User was removed from the permission group by mistake. It has happened twice this week. We have a client deadline today.,Access Management
+DAT-10,Good morning. Stored procedure returns duplicate rows from the table. There is no workaround. It worked fine yesterday.,Database
+DAT-13,SQL agent backup job failed overnight. It started this morning. It worked fine yesterday. Contact me at priya.examplar@example.com or +1 202-555-0126.,Database
+APP-08,Good morning. Invoice form in the portal does not save. There is no workaround. We have a client deadline today. Contact me at meera.sampleton@example.com or +1 202-555-0148.,Application
+ACC-15,New user account cannot log in with MFA. It worked fine yesterday. We have a client deadline today. Contact me at priya.testperson@example.com or +1 202-555-0124.,Access Management
+NET-11,Good morning. No internet connection on the wired LAN port. There is no workaround. It started this morning.,Network
+HAR-14,Good morning. Laptop does not power on after a liquid spill. There is no workaround. It worked fine yesterday. Contact me at priya.testperson@example.com or +1 202-555-0190.,Hardware
+ACC-13,Good morning. Locked account after a password change. Only one person is affected. We have a client deadline today.,Access Management
+APP-07,Urgent: Report screen in the CRM application shows wrong totals. It worked fine yesterday. Only one person is affected.,Application
+HAR-02,"Hello, Laptop battery does not charge. It worked fine yesterday. Please help as soon as possible. Contact me at nimal.sampleton@example.com or +1 202-555-0149.",Hardware
+NET-09,Router reboot caused a network outage at the branch. This affects the whole team. Only one person is affected.,Network
+HAR-12,"Hello, Printer is out of toner and shows a paper tray fault. Please help as soon as possible. It worked fine yesterday.",Hardware
+APP-13,"Hi team, Finance portal throws an error when exporting a report. Only one person is affected. We have a client deadline today.",Application
+APP-12,Good morning. Dashboard page in the app does not load after the update. There is no workaround. Only one person is affected. Contact me at dilini.demosinghe@example.com or +1 202-555-0191.,Application
+ACC-04,Urgent: User needs permission to the HR group. It started this morning. It has happened twice this week. Contact me at priya.testperson@example.com or +1 202-555-0193.,Access Management
+HAR-03,"Hi team, Docking station does not detect the monitor. It has happened twice this week. There is no workaround.",Hardware
+DAT-00,Urgent: SQL query is running very slowly on the reporting database. This affects the whole team. Only one person is affected. Contact me at tharushi.fakeratne@example.com or +1 202-555-0176.,Database
+DAT-02,Deadlocks reported on the orders table. It worked fine yesterday. It has happened twice this week. Contact me at nimal.mockwell@example.com or +1 202-555-0149.,Database
+APP-10,New release broke the checkout page on the web portal. We have a client deadline today. Only one person is affected. Contact me at tharushi.examplar@example.com or +1 202-555-0195.,Application
+NET-13,Urgent: DHCP is not giving an IP address on the office network. It worked fine yesterday. There is no workaround.,Network
+DAT-02,Good morning. Deadlocks reported on the orders table. Please help as soon as possible. It has happened twice this week.,Database
+NET-08,"Hello, Wi-Fi signal is weak and the connection drops in the meeting room. It has happened twice this week. This affects the whole team.",Network
+ACC-15,Good morning. New user account cannot log in with MFA. We have a client deadline today. There is no workaround. Contact me at arjun.sampleton@example.com or +1 202-555-0173.,Access Management
+DAT-13,Urgent: SQL agent backup job failed overnight. It has happened twice this week. This affects the whole team.,Database
+APP-03,Good morning. Export button in the finance application does nothing. This affects the whole team. There is no workaround.,Application
+APP-09,"Hello, Search feature in the web application returns an error page. It has happened twice this week. Please help as soon as possible. Contact me at dilini.mockwell@example.com or +1 202-555-0130.",Application
+HAR-08,"Hi team, Laptop fan is loud and the device overheats. This affects the whole team. Please help as soon as possible.",Hardware
+DAT-08,Good morning. SQL error when inserting rows into the invoice table. This affects the whole team. Please help as soon as possible. Contact me at imran.fakeratne@example.com or +1 202-555-0126.,Database
+APP-12,Urgent: Dashboard page in the app does not load after the update. It started this morning. Please help as soon as possible. Contact me at priya.mockwell@example.com or +1 202-555-0163.,Application
+HAR-04,"Hi team, Keyboard keys are stuck on the laptop. Please help as soon as possible. It worked fine yesterday. Contact me at nimal.sampleton@example.com or +1 202-555-0186.",Hardware
+NET-01,Good morning. Cannot connect to the office Wi-Fi. It started this morning. There is no workaround. Contact me at tharushi.mockwell@example.com or +1 202-555-0195.,Network
+HAR-06,"Hi team, Monitor is flickering. It started this morning. It worked fine yesterday.",Hardware
+DAT-14,"Hello, Schema migration left the database table locked. It worked fine yesterday. There is no workaround. Contact me at sahan.fakeratne@example.com or +1 202-555-0181.",Database
+ACC-01,New starter needs access to the shared finance folder. It worked fine yesterday. We have a client deadline today.,Access Management
+APP-13,"Hi team, Finance portal throws an error when exporting a report. We have a client deadline today. Please help as soon as possible.",Application
+NET-08,Urgent: Wi-Fi signal is weak and the connection drops in the meeting room. It has happened twice this week. There is no workaround. Contact me at ruwan.demosinghe@example.com or +1 202-555-0124.,Network
+DAT-14,Good morning. Schema migration left the database table locked. Only one person is affected. There is no workaround. Contact me at priya.sampleton@example.com or +1 202-555-0150.,Database
+HAR-01,"Hi team, Printer on floor 2 has a paper jam. There is no workaround. It worked fine yesterday.",Hardware
+ACC-11,Urgent: Contractor account needs an access extension. It has happened twice this week. Please help as soon as possible.,Access Management
+ACC-12,Urgent: User was removed from the permission group by mistake. There is no workaround. Please help as soon as possible. Contact me at imran.examplar@example.com or +1 202-555-0188.,Access Management
+DAT-07,Restore of the database backup did not complete. It worked fine yesterday. It has happened twice this week.,Database
+HAR-15,"Hi team, Second monitor stays black when plugged into the laptop. Please help as soon as possible. We have a client deadline today.",Hardware
+ACC-10,Urgent: Single sign-on login fails for one user account. Only one person is affected. There is no workaround. Contact me at dilini.examplar@example.com or +1 202-555-0113.,Access Management
+DAT-10,Urgent: Stored procedure returns duplicate rows from the table. We have a client deadline today. Please help as soon as possible.,Database
+DAT-11,Urgent: Tablespace is full on the production database. It worked fine yesterday. We have a client deadline today. Contact me at meera.fakeratne@example.com or +1 202-555-0148.,Database
+APP-14,Good morning. Upload feature in the mobile app crashes. It started this morning. This affects the whole team.,Application
+NET-14,Wi-Fi connection fails for guests in the office. Only one person is affected. We have a client deadline today.,Network
+HAR-01,"Hi team, Printer on floor 2 has a paper jam. It started this morning. There is no workaround.",Hardware
+NET-08,Good morning. Wi-Fi signal is weak and the connection drops in the meeting room. We have a client deadline today. It worked fine yesterday.,Network
+NET-15,"Hi team, DNS lookup is slow over the VPN connection. It started this morning. It has happened twice this week.",Network
+HAR-07,Printer prints blank pages. Please help as soon as possible. It has happened twice this week.,Application
+DAT-00,Urgent: SQL query is running very slowly on the reporting database. Only one person is affected. We have a client deadline today.,Database
+APP-11,Urgent: Application shows a bug in the date field on the form. It worked fine yesterday. It has happened twice this week. Contact me at dilini.mockwell@example.com or +1 202-555-0165.,Application
+NET-06,Good morning. Firewall is blocking traffic to the partner network. It started this morning. Please help as soon as possible. Contact me at arjun.sampleton@example.com or +1 202-555-0153.,Network
+HAR-05,"Hi team, Desktop computer does not power on. Please help as soon as possible. We have a client deadline today.",Hardware
+APP-13,"Hello, Finance portal throws an error when exporting a report. We have a client deadline today. Please help as soon as possible. Contact me at nimal.testperson@example.com or +1 202-555-0101.",Application
+DAT-08,"Hi team, SQL error when inserting rows into the invoice table. It has happened twice this week. It started this morning. Contact me at tharushi.mockwell@example.com or +1 202-555-0107.",Database
+HAR-04,Keyboard keys are stuck on the laptop. We have a client deadline today. It worked fine yesterday.,Hardware
+NET-04,Urgent: Switch on floor 3 is offline and the network is down. This affects the whole team. There is no workaround.,Network
+DAT-14,Urgent: Schema migration left the database table locked. Only one person is affected. This affects the whole team. Contact me at meera.demosinghe@example.com or +1 202-555-0139.,Database
+HAR-02,Laptop battery does not charge. Only one person is affected. This affects the whole team.,Hardware
+APP-03,"Hello, Export button in the finance application does nothing. We have a client deadline today. Please help as soon as possible. Contact me at dilini.fakeratne@example.com or +1 202-555-0182.",Application
+HAR-09,Good morning. Mouse and keyboard are not detected by the docking station. It started this morning. Only one person is affected.,Hardware
+HAR-05,"Hi team, Desktop computer does not power on. Only one person is affected. We have a client deadline today.",Hardware
+NET-04,"Hi team, Switch on floor 3 is offline and the network is down. We have a client deadline today. It worked fine yesterday. Contact me at meera.fakeratne@example.com or +1 202-555-0122.",Network
+HAR-07,"Hi team, Printer prints blank pages. This affects the whole team. It worked fine yesterday. Contact me at kavya.sampleton@example.com or +1 202-555-0119.",Hardware
+HAR-11,Good morning. Headset microphone is broken. We have a client deadline today. This affects the whole team.,Hardware
+NET-11,No internet connection on the wired LAN port. There is no workaround. This affects the whole team.,Network
+ACC-11,Urgent: Contractor account needs an access extension. Please help as soon as possible. We have a client deadline today. Contact me at kavya.mockwell@example.com or +1 202-555-0138.,Database
+APP-07,"Hello, Report screen in the CRM application shows wrong totals. This affects the whole team. We have a client deadline today.",Application
+HAR-15,"Hi team, Second monitor stays black when plugged into the laptop. It has happened twice this week. This affects the whole team.",Hardware
+NET-12,"Hi team, Firewall rule change stopped the VPN traffic. It worked fine yesterday. There is no workaround.",Network
+NET-04,"Hello, Switch on floor 3 is offline and the network is down. It worked fine yesterday. Please help as soon as possible.",Network
+HAR-00,"Hello, Laptop screen is cracked. It has happened twice this week. Only one person is affected. Contact me at meera.testperson@example.com or +1 202-555-0150.",Hardware
+NET-13,"Hi team, DHCP is not giving an IP address on the office network. This affects the whole team. There is no workaround.",Network
+DAT-06,Index is missing on the customer table and the query times out. It has happened twice this week. Please help as soon as possible. Contact me at nimal.testperson@example.com or +1 202-555-0173.,Database
+NET-01,Cannot connect to the office Wi-Fi. It has happened twice this week. It worked fine yesterday.,Network
+ACC-01,"Hi team, New starter needs access to the shared finance folder. This affects the whole team. Please help as soon as possible. Contact me at nimal.mockwell@example.com or +1 202-555-0134.",Access Management
+ACC-14,Good morning. Request for admin permission on a shared mailbox. It worked fine yesterday. This affects the whole team.,Access Management
+HAR-09,"Hi team, Mouse and keyboard are not detected by the docking station. Only one person is affected. Please help as soon as possible.",Hardware
+DAT-15,Good morning. Slow query after the database index rebuild. Only one person is affected. This affects the whole team. Contact me at meera.demosinghe@example.com or +1 202-555-0128.,Database
+HAR-15,"Hi team, Second monitor stays black when plugged into the laptop. Please help as soon as possible. We have a client deadline today.",Hardware
+ACC-11,Good morning. Contractor account needs an access extension. This affects the whole team. Please help as soon as possible.,Access Management
+APP-08,"Hello, Invoice form in the portal does not save. Please help as soon as possible. It worked fine yesterday.",Application
+ACC-10,Single sign-on login fails for one user account. This affects the whole team. It worked fine yesterday. Contact me at tharushi.fakeratne@example.com or +1 202-555-0197.,Access Management
+ACC-05,"Hello, Leaver account must be disabled today. It started this morning. Only one person is affected.",Access Management
+DAT-06,"Hi team, Index is missing on the customer table and the query times out. Please help as soon as possible. It worked fine yesterday.",Database
+APP-05,Good morning. HR portal shows an error when submitting a leave form. We have a client deadline today. It started this morning. Contact me at imran.examplar@example.com or +1 202-555-0192.,Application
+ACC-00,Good morning. Password reset is needed for a locked account. There is no workaround. Please help as soon as possible.,Access Management
+APP-09,"Hi team, Search feature in the web application returns an error page. It started this morning. We have a client deadline today. Contact me at tharushi.fakeratne@example.com or +1 202-555-0104.",Application
+ACC-01,Urgent: New starter needs access to the shared finance folder. We have a client deadline today. It worked fine yesterday.,Access Management
+DAT-14,Urgent: Schema migration left the database table locked. It has happened twice this week. Only one person is affected.,Database
+ACC-15,"Hello, New user account cannot log in with MFA. We have a client deadline today. Only one person is affected. Contact me at priya.examplar@example.com or +1 202-555-0199.",Access Management
+ACC-03,Account is locked after too many login attempts. Please help as soon as possible. It has happened twice this week. Contact me at priya.testperson@example.com or +1 202-555-0187.,Access Management
+NET-05,"Hi team, High packet loss on the WAN link to the branch. Only one person is affected. It started this morning.",Network
+APP-10,Good morning. New release broke the checkout page on the web portal. We have a client deadline today. There is no workaround. Contact me at imran.examplar@example.com or +1 202-555-0150.,Application
+DAT-07,Good morning. Restore of the database backup did not complete. This affects the whole team. It started this morning. Contact me at priya.demosinghe@example.com or +1 202-555-0114.,Database
+HAR-01,Urgent: Printer on floor 2 has a paper jam. It started this morning. Please help as soon as possible. Contact me at kavya.sampleton@example.com or +1 202-555-0140.,Hardware
+NET-10,Good morning. Network latency is high between the two offices. Please help as soon as possible. We have a client deadline today. Contact me at tharushi.testperson@example.com or +1 202-555-0185.,Network
+NET-02,"Hello, Network is very slow in the branch office. There is no workaround. Only one person is affected.",Network
+DAT-04,Replication lag on the standby database. It started this morning. It has happened twice this week. Contact me at sahan.mockwell@example.com or +1 202-555-0140.,Database
+ACC-07,"Hi team, MFA device was lost and the user needs a login reset. Only one person is affected. There is no workaround.",Access Management
+ACC-10,"Hi team, Single sign-on login fails for one user account. It has happened twice this week. We have a client deadline today.",Access Management
+APP-09,"Hello, Search feature in the web application returns an error page. This affects the whole team. It worked fine yesterday. Contact me at priya.sampleton@example.com or +1 202-555-0166.",Application
+NET-15,DNS lookup is slow over the VPN connection. Please help as soon as possible. It worked fine yesterday.,Network
+APP-03,Good morning. Export button in the finance application does nothing. Please help as soon as possible. We have a client deadline today. Contact me at kavya.fakeratne@example.com or +1 202-555-0117.,Application
+DAT-08,Urgent: SQL error when inserting rows into the invoice table. There is no workaround. Only one person is affected. Contact me at tharushi.examplar@example.com or +1 202-555-0168.,Database
+ACC-08,Good morning. Role change requires new access permission. It started this morning. It worked fine yesterday.,Access Management
+ACC-07,Urgent: MFA device was lost and the user needs a login reset. We have a client deadline today. It has happened twice this week.,Access Management
+NET-10,Good morning. Network latency is high between the two offices. Only one person is affected. This affects the whole team.,Network
+APP-08,Urgent: Invoice form in the portal does not save. Please help as soon as possible. Only one person is affected.,Application
+ACC-06,Password expired and the user cannot log in. It worked fine yesterday. It has happened twice this week.,Access Management
+ACC-06,"Hello, Password expired and the user cannot log in. Only one person is affected. It has happened twice this week. Contact me at nimal.fakeratne@example.com or +1 202-555-0183.",Access Management
+DAT-09,Urgent: Database replication has stopped. This affects the whole team. It started this morning.,Database
+DAT-06,Urgent: Index is missing on the customer table and the query times out. It started this morning. There is no workaround.,Database
+NET-13,Good morning. DHCP is not giving an IP address on the office network. Please help as soon as possible. This affects the whole team.,Database
+NET-00,"Hello, VPN connection drops every few minutes. We have a client deadline today. Please help as soon as possible.",Network
+NET-02,"Hi team, Network is very slow in the branch office. This affects the whole team. There is no workaround.",Network
+DAT-03,"Hello, Nightly database backup failed. This affects the whole team. There is no workaround. Contact me at tharushi.mockwell@example.com or +1 202-555-0127.",Database
+APP-07,Urgent: Report screen in the CRM application shows wrong totals. This affects the whole team. It worked fine yesterday.,Application
+ACC-15,"Hello, New user account cannot log in with MFA. This affects the whole team. Please help as soon as possible.",Access Management
+APP-15,"Hello, CRM application screen freezes when saving a form. This affects the whole team. It worked fine yesterday. Contact me at meera.testperson@example.com or +1 202-555-0177.",Application
+APP-10,"Hello, New release broke the checkout page on the web portal. It started this morning. This affects the whole team.",Application
+DAT-09,"Hello, Database replication has stopped. We have a client deadline today. It worked fine yesterday. Contact me at imran.mockwell@example.com or +1 202-555-0196.",Database
+ACC-01,"Hello, New starter needs access to the shared finance folder. Please help as soon as possible. This affects the whole team.",Access Management
+DAT-09,Database replication has stopped. It has happened twice this week. It started this morning.,Database
+NET-03,Urgent: DNS is not resolving internal host names. Only one person is affected. This affects the whole team.,Network
+HAR-09,"Hi team, Mouse and keyboard are not detected by the docking station. Please help as soon as possible. It has happened twice this week. Contact me at imran.demosinghe@example.com or +1 202-555-0101.",Hardware
+APP-15,"Hello, CRM application screen freezes when saving a form. This affects the whole team. There is no workaround.",Application
+HAR-14,Urgent: Laptop does not power on after a liquid spill. It started this morning. Please help as soon as possible.,Hardware
+APP-00,Good morning. Payroll application crashes when opening a report. It worked fine yesterday. This affects the whole team.,Application
+NET-15,Good morning. DNS lookup is slow over the VPN connection. It worked fine yesterday. We have a client deadline today.,Network
+DAT-01,Good morning. Database server is out of storage for the transaction log. There is no workaround. Please help as soon as possible. Contact me at tharushi.testperson@example.com or +1 202-555-0135.,Database
+NET-11,"Hello, No internet connection on the wired LAN port. It worked fine yesterday. It started this morning.",Network
+HAR-00,Laptop screen is cracked. It has happened twice this week. It worked fine yesterday.,Hardware
+ACC-00,"Hi team, Password reset is needed for a locked account. It started this morning. Please help as soon as possible.",Access Management
+ACC-12,Good morning. User was removed from the permission group by mistake. It started this morning. There is no workaround.,Access Management
+APP-07,Urgent: Report screen in the CRM application shows wrong totals. Please help as soon as possible. We have a client deadline today. Contact me at imran.mockwell@example.com or +1 202-555-0103.,Application
+APP-15,"Hello, CRM application screen freezes when saving a form. We have a client deadline today. It has happened twice this week.",Application
+NET-14,Good morning. Wi-Fi connection fails for guests in the office. Only one person is affected. This affects the whole team.,Network
+HAR-06,"Hi team, Monitor is flickering. It started this morning. We have a client deadline today. Contact me at dilini.fakeratne@example.com or +1 202-555-0143.",Hardware
+DAT-07,Urgent: Restore of the database backup did not complete. It started this morning. Only one person is affected.,Database
+ACC-06,"Hello, Password expired and the user cannot log in. It worked fine yesterday. It started this morning. Contact me at kavya.demosinghe@example.com or +1 202-555-0190.",Access Management
+APP-02,Good morning. Mobile app freezes on the payment screen. It has happened twice this week. Please help as soon as possible.,Application
+NET-00,VPN connection drops every few minutes. It worked fine yesterday. This affects the whole team.,Network
+NET-07,Good morning. VPN client cannot reach the gateway. It worked fine yesterday. Please help as soon as possible. Contact me at priya.examplar@example.com or +1 202-555-0175.,Network
+APP-00,"Hello, Payroll application crashes when opening a report. It started this morning. There is no workaround.",Application
+HAR-00,Laptop screen is cracked. Please help as soon as possible. We have a client deadline today.,Hardware
+ACC-02,"Hi team, MFA code is not accepted at login. This affects the whole team. Please help as soon as possible.",Access Management
+NET-05,Urgent: High packet loss on the WAN link to the branch. There is no workaround. We have a client deadline today.,Network
+DAT-12,"Hi team, Query on the orders table causes blocking locks. Please help as soon as possible. Only one person is affected. Contact me at tharushi.mockwell@example.com or +1 202-555-0169.",Database
+APP-12,Urgent: Dashboard page in the app does not load after the update. It worked fine yesterday. This affects the whole team.,Application
+APP-08,Invoice form in the portal does not save. It worked fine yesterday. There is no workaround.,Application
+DAT-09,"Hi team, Database replication has stopped. There is no workaround. Please help as soon as possible.",Database
+DAT-01,Urgent: Database server is out of storage for the transaction log. Only one person is affected. It has happened twice this week.,Database
+NET-12,Firewall rule change stopped the VPN traffic. There is no workaround. It started this morning.,Network
+NET-07,"Hi team, VPN client cannot reach the gateway. There is no workaround. Please help as soon as possible. Contact me at kavya.fakeratne@example.com or +1 202-555-0147.",Network
+ACC-03,Account is locked after too many login attempts. This affects the whole team. Please help as soon as possible.,Access Management
+ACC-02,MFA code is not accepted at login. Please help as soon as possible. Only one person is affected.,Access Management
+HAR-12,"Hi team, Printer is out of toner and shows a paper tray fault. It started this morning. Please help as soon as possible.",Hardware
+APP-03,"Hi team, Export button in the finance application does nothing. Only one person is affected. It has happened twice this week.",Application
+HAR-13,"Hello, Desktop hard drive makes a clicking noise. We have a client deadline today. This affects the whole team.",Hardware
+APP-04,Good morning. Application page is blank after the update. It worked fine yesterday. This affects the whole team.,Application
+HAR-07,"Hi team, Printer prints blank pages. It started this morning. This affects the whole team. Contact me at arjun.demosinghe@example.com or +1 202-555-0102.",Hardware
+HAR-04,"Hi team, Keyboard keys are stuck on the laptop. It has happened twice this week. It worked fine yesterday. Contact me at sahan.testperson@example.com or +1 202-555-0148.",Hardware
+NET-13,"Hi team, DHCP is not giving an IP address on the office network. Only one person is affected. It worked fine yesterday.",Network
+DAT-08,Urgent: SQL error when inserting rows into the invoice table. It started this morning. This affects the whole team.,Database
+APP-05,"Hi team, HR portal shows an error when submitting a leave form. It worked fine yesterday. We have a client deadline today.",Application
+HAR-04,"Hi team, Keyboard keys are stuck on the laptop. There is no workaround. Only one person is affected.",Hardware
+APP-03,Urgent: Export button in the finance application does nothing. We have a client deadline today. Please help as soon as possible.,Application
+ACC-15,New user account cannot log in with MFA. It worked fine yesterday. We have a client deadline today.,Access Management
+APP-05,Urgent: HR portal shows an error when submitting a leave form. Only one person is affected. This affects the whole team.,Application
+ACC-14,"Hello, Request for admin permission on a shared mailbox. It worked fine yesterday. Please help as soon as possible. Contact me at arjun.fakeratne@example.com or +1 202-555-0181.",Access Management
+DAT-02,Urgent: Deadlocks reported on the orders table. There is no workaround. Only one person is affected.,Database
+HAR-10,Good morning. Laptop charger is broken. It started this morning. This affects the whole team.,Hardware
+APP-15,"Hi team, CRM application screen freezes when saving a form. There is no workaround. It started this morning.",Application
+HAR-10,Urgent: Laptop charger is broken. It has happened twice this week. Only one person is affected.,Hardware
+HAR-12,"Hi team, Printer is out of toner and shows a paper tray fault. This affects the whole team. It has happened twice this week. Contact me at meera.sampleton@example.com or +1 202-555-0163.",Hardware
+DAT-13,Urgent: SQL agent backup job failed overnight. This affects the whole team. There is no workaround.,Database
+DAT-13,"Hi team, SQL agent backup job failed overnight. Only one person is affected. We have a client deadline today.",Database
+DAT-08,Urgent: SQL error when inserting rows into the invoice table. It has happened twice this week. Please help as soon as possible. Contact me at ruwan.sampleton@example.com or +1 202-555-0190.,Database
+NET-01,Cannot connect to the office Wi-Fi. We have a client deadline today. It has happened twice this week.,Network
+DAT-15,"Hi team, Slow query after the database index rebuild. Please help as soon as possible. Only one person is affected.",Database
+APP-00,"Hi team, Payroll application crashes when opening a report. It has happened twice this week. This affects the whole team. Contact me at sahan.testperson@example.com or +1 202-555-0188.",Application
+DAT-15,Urgent: Slow query after the database index rebuild. We have a client deadline today. It started this morning.,Database
+APP-04,Good morning. Application page is blank after the update. We have a client deadline today. This affects the whole team. Contact me at kavya.demosinghe@example.com or +1 202-555-0155.,Application
+ACC-13,"Hi team, Locked account after a password change. Only one person is affected. It has happened twice this week. Contact me at priya.fakeratne@example.com or +1 202-555-0137.",Access Management
+NET-12,Firewall rule change stopped the VPN traffic. There is no workaround. It worked fine yesterday.,Network
+APP-01,"Hello, Web portal shows error 500 after the new release. It started this morning. There is no workaround.",Application
+DAT-14,"Hi team, Schema migration left the database table locked. Only one person is affected. There is no workaround.",Database
+HAR-13,Good morning. Desktop hard drive makes a clicking noise. It worked fine yesterday. We have a client deadline today.,Hardware
+NET-04,Good morning. Switch on floor 3 is offline and the network is down. Please help as soon as possible. It started this morning.,Network
+APP-11,"Hi team, Application shows a bug in the date field on the form. We have a client deadline today. It started this morning.",Application
+ACC-03,"Hi team, Account is locked after too many login attempts. We have a client deadline today. It has happened twice this week.",Access Management
+ACC-03,"Hello, Account is locked after too many login attempts. It worked fine yesterday. It has happened twice this week.",Access Management
+DAT-11,Tablespace is full on the production database. We have a client deadline today. Please help as soon as possible. Contact me at priya.examplar@example.com or +1 202-555-0156.,Database
+APP-09,Search feature in the web application returns an error page. Only one person is affected. Please help as soon as possible. Contact me at arjun.examplar@example.com or +1 202-555-0169.,Application
+HAR-11,Good morning. Headset microphone is broken. Only one person is affected. It worked fine yesterday.,Hardware
+APP-01,Web portal shows error 500 after the new release. There is no workaround. It has happened twice this week. Contact me at sahan.fakeratne@example.com or +1 202-555-0154.,Application
+APP-11,"Hi team, Application shows a bug in the date field on the form. It started this morning. It has happened twice this week.",Application
+NET-07,VPN client cannot reach the gateway. It started this morning. There is no workaround. Contact me at priya.examplar@example.com or +1 202-555-0103.,Network
+ACC-09,Good morning. Access denied when opening the shared folder. We have a client deadline today. There is no workaround.,Access Management
+ACC-09,Urgent: Access denied when opening the shared folder. It has happened twice this week. It started this morning. Contact me at kavya.mockwell@example.com or +1 202-555-0171.,Access Management
+HAR-11,Headset microphone is broken. It started this morning. There is no workaround.,Hardware
+HAR-08,Good morning. Laptop fan is loud and the device overheats. There is no workaround. It has happened twice this week.,Hardware
+APP-13,Finance portal throws an error when exporting a report. It has happened twice this week. We have a client deadline today.,Application
+NET-07,Urgent: VPN client cannot reach the gateway. It worked fine yesterday. It started this morning.,Network
+NET-01,"Hello, Cannot connect to the office Wi-Fi. It started this morning. Only one person is affected.",Network
+DAT-00,"Hi team, SQL query is running very slowly on the reporting database. Only one person is affected. It has happened twice this week.",Database
+DAT-07,Restore of the database backup did not complete. There is no workaround. It started this morning.,Database
+HAR-01,"Hi team, Printer on floor 2 has a paper jam. Only one person is affected. There is no workaround. Contact me at ruwan.sampleton@example.com or +1 202-555-0197.",Hardware
+HAR-02,Good morning. Laptop battery does not charge. It started this morning. We have a client deadline today.,Hardware
+DAT-02,Deadlocks reported on the orders table. Please help as soon as possible. This affects the whole team.,Database
+APP-12,Urgent: Dashboard page in the app does not load after the update. It started this morning. There is no workaround.,Access Management
+ACC-01,Urgent: New starter needs access to the shared finance folder. It has happened twice this week. Only one person is affected. Contact me at nimal.mockwell@example.com or +1 202-555-0132.,Hardware
+DAT-00,"Hello, SQL query is running very slowly on the reporting database. Only one person is affected. We have a client deadline today.",Database
+ACC-06,Urgent: Password expired and the user cannot log in. Only one person is affected. There is no workaround.,Access Management
+ACC-03,"Hello, Account is locked after too many login attempts. There is no workaround. It started this morning. Contact me at dilini.examplar@example.com or +1 202-555-0185.",Access Management
+NET-04,"Hi team, Switch on floor 3 is offline and the network is down. Only one person is affected. We have a client deadline today.",Network
+DAT-11,"Hi team, Tablespace is full on the production database. This affects the whole team. It started this morning. Contact me at kavya.fakeratne@example.com or +1 202-555-0177.",Database
+NET-07,"Hi team, VPN client cannot reach the gateway. It has happened twice this week. There is no workaround.",Network
+DAT-14,"Hi team, Schema migration left the database table locked. Only one person is affected. There is no workaround.",Database
+APP-06,"Hello, The app crashes on start after the latest release. This affects the whole team. We have a client deadline today.",Application
+DAT-02,Deadlocks reported on the orders table. We have a client deadline today. It worked fine yesterday.,Database
+HAR-07,Good morning. Printer prints blank pages. It started this morning. This affects the whole team. Contact me at tharushi.examplar@example.com or +1 202-555-0153.,Hardware
+ACC-04,Good morning. User needs permission to the HR group. Only one person is affected. We have a client deadline today. Contact me at ruwan.sampleton@example.com or +1 202-555-0101.,Access Management
+APP-02,"Hello, Mobile app freezes on the payment screen. It has happened twice this week. Please help as soon as possible.",Application
+HAR-15,"Hello, Second monitor stays black when plugged into the laptop. It has happened twice this week. Only one person is affected.",Hardware
+DAT-10,"Hi team, Stored procedure returns duplicate rows from the table. It worked fine yesterday. We have a client deadline today.",Database
+NET-09,Urgent: Router reboot caused a network outage at the branch. This affects the whole team. There is no workaround. Contact me at sahan.fakeratne@example.com or +1 202-555-0186.,Network
+APP-15,Good morning. CRM application screen freezes when saving a form. Only one person is affected. We have a client deadline today.,Application
+ACC-09,Access denied when opening the shared folder. It worked fine yesterday. This affects the whole team. Contact me at ruwan.demosinghe@example.com or +1 202-555-0186.,Access Management
+NET-11,No internet connection on the wired LAN port. It worked fine yesterday. This affects the whole team.,Network
+NET-03,DNS is not resolving internal host names. Only one person is affected. We have a client deadline today.,Network
+HAR-12,"Hi team, Printer is out of toner and shows a paper tray fault. It worked fine yesterday. It started this morning. Contact me at sahan.demosinghe@example.com or +1 202-555-0197.",Hardware
+APP-08,Urgent: Invoice form in the portal does not save. Only one person is affected. Please help as soon as possible. Contact me at kavya.demosinghe@example.com or +1 202-555-0149.,Application
+ACC-14,"Hi team, Request for admin permission on a shared mailbox. It worked fine yesterday. There is no workaround.",Access Management
+NET-09,"Hello, Router reboot caused a network outage at the branch. We have a client deadline today. There is no workaround. Contact me at dilini.demosinghe@example.com or +1 202-555-0128.",Network
+ACC-10,Single sign-on login fails for one user account. Please help as soon as possible. It worked fine yesterday.,Access Management
+DAT-12,"Hi team, Query on the orders table causes blocking locks. There is no workaround. It started this morning. Contact me at arjun.testperson@example.com or +1 202-555-0181.",Database
+APP-05,HR portal shows an error when submitting a leave form. It worked fine yesterday. There is no workaround.,Application
+HAR-13,"Hi team, Desktop hard drive makes a clicking noise. Only one person is affected. It worked fine yesterday.",Hardware
+ACC-14,Good morning. Request for admin permission on a shared mailbox. Only one person is affected. There is no workaround.,Access Management
+ACC-00,Urgent: Password reset is needed for a locked account. Only one person is affected. It worked fine yesterday.,Access Management
+HAR-04,Urgent: Keyboard keys are stuck on the laptop. We have a client deadline today. This affects the whole team.,Hardware
+NET-12,"Hello, Firewall rule change stopped the VPN traffic. It has happened twice this week. Please help as soon as possible. Contact me at priya.demosinghe@example.com or +1 202-555-0184.",Network
+ACC-08,"Hi team, Role change requires new access permission. This affects the whole team. It has happened twice this week.",Access Management
+ACC-00,"Hello, Password reset is needed for a locked account. There is no workaround. It has happened twice this week.",Access Management
+HAR-00,Laptop screen is cracked. Only one person is affected. We have a client deadline today.,Hardware
+DAT-08,"Hello, SQL error when inserting rows into the invoice table. We have a client deadline today. Please help as soon as possible. Contact me at dilini.testperson@example.com or +1 202-555-0112.",Database
+HAR-12,Urgent: Printer is out of toner and shows a paper tray fault. Please help as soon as possible. We have a client deadline today. Contact me at kavya.examplar@example.com or +1 202-555-0130.,Hardware
+APP-08,"Hi team, Invoice form in the portal does not save. It started this morning. We have a client deadline today. Contact me at priya.demosinghe@example.com or +1 202-555-0188.",Application
+DAT-09,Good morning. Database replication has stopped. There is no workaround. Only one person is affected.,Database
+ACC-12,User was removed from the permission group by mistake. We have a client deadline today. There is no workaround.,Access Management
+ACC-07,"Hello, MFA device was lost and the user needs a login reset. It worked fine yesterday. This affects the whole team. Contact me at arjun.mockwell@example.com or +1 202-555-0128.",Access Management
+DAT-12,Good morning. Query on the orders table causes blocking locks. Please help as soon as possible. Only one person is affected. Contact me at tharushi.testperson@example.com or +1 202-555-0152.,Database
+APP-11,Good morning. Application shows a bug in the date field on the form. This affects the whole team. It started this morning.,Application
+APP-14,Upload feature in the mobile app crashes. This affects the whole team. It worked fine yesterday. Contact me at kavya.testperson@example.com or +1 202-555-0182.,Application
+ACC-15,Urgent: New user account cannot log in with MFA. Please help as soon as possible. It worked fine yesterday.,Access Management
+NET-00,Good morning. VPN connection drops every few minutes. Please help as soon as possible. It started this morning. Contact me at arjun.examplar@example.com or +1 202-555-0197.,Network
+NET-13,DHCP is not giving an IP address on the office network. Please help as soon as possible. It has happened twice this week. Contact me at dilini.mockwell@example.com or +1 202-555-0108.,Network
+DAT-11,"Hello, Tablespace is full on the production database. Please help as soon as possible. Only one person is affected. Contact me at sahan.fakeratne@example.com or +1 202-555-0118.",Database
+APP-07,Urgent: Report screen in the CRM application shows wrong totals. It has happened twice this week. We have a client deadline today.,Application
+NET-12,"Hello, Firewall rule change stopped the VPN traffic. It has happened twice this week. Please help as soon as possible.",Network
+HAR-01,"Hello, Printer on floor 2 has a paper jam. We have a client deadline today. It has happened twice this week. Contact me at priya.demosinghe@example.com or +1 202-555-0187.",Network
+APP-10,Good morning. New release broke the checkout page on the web portal. It has happened twice this week. We have a client deadline today.,Application
+HAR-15,"Hello, Second monitor stays black when plugged into the laptop. There is no workaround. We have a client deadline today. Contact me at sahan.mockwell@example.com or +1 202-555-0116.",Hardware
+APP-02,Good morning. Mobile app freezes on the payment screen. It has happened twice this week. It started this morning.,Application
+NET-02,Urgent: Network is very slow in the branch office. It worked fine yesterday. Please help as soon as possible.,Network
+HAR-14,Laptop does not power on after a liquid spill. Please help as soon as possible. This affects the whole team. Contact me at sahan.examplar@example.com or +1 202-555-0146.,Hardware
+NET-10,Good morning. Network latency is high between the two offices. Only one person is affected. It started this morning. Contact me at imran.testperson@example.com or +1 202-555-0114.,Network
+DAT-09,Database replication has stopped. There is no workaround. It started this morning. Contact me at nimal.examplar@example.com or +1 202-555-0187.,Database

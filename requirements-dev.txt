@@ -1,0 +1,7 @@
+-r requirements.txt
+# Same versions as the SageMaker scikit-learn 1.2-1 image
+scikit-learn==1.2.1
+numpy<1.25
+pandas==1.5.3
+joblib
+pytest

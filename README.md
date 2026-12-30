@@ -1,0 +1,99 @@
+# IT Incident Triage on AWS
+
+An IT service desk receives free-text tickets. This prototype:
+
+1. **predicts the resolver team** with a custom ML classifier on Amazon SageMaker, and
+2. **writes a summary and handover note** with a managed foundation model (Amazon Nova Micro on Bedrock).
+
+If either part fails, the ticket is still handled: it goes to a person with a clear reason.
+All tickets, names and contact details in this repository are **fabricated**.
+
+## Architecture
+
+```mermaid
+flowchart TB
+  subgraph W1["Workflow 2: train and register (GitHub Actions)"]
+    A[tickets.csv] --> B[Prepare<br/>mask PII, split] --> C[Train] --> D[Evaluate]
+    D --> E{Evaluation gate}
+    E -- fail --> F[Pipeline fails<br/>nothing registered]
+    E -- pass --> G[(Model Registry<br/>PendingManualApproval)]
+  end
+  G --> H[/Human approves/]
+  subgraph W2["Workflow 3: deploy (GitHub Actions, separate role)"]
+    H --> I[Deploy approved version] --> J[Verify version<br/>and smoke tests]
+  end
+  J --> K[SageMaker serverless endpoint<br/>IAM-authenticated]
+  subgraph APP["Triage app"]
+    T[Ticket] --> M[Mask PII<br/>stop if incomplete]
+    M --> P[Bedrock guardrail<br/>+ Nova Micro] --> V[Validate output<br/>and safety rules]
+    V -- safe --> R[Team + handover note]
+    V -- unsafe or invalid --> S[Withhold, flag for a person]
+  end
+  M --> K --> R
+  K -. unavailable .-> S
+  P -. unavailable .-> S
+```
+
+## Repository map
+
+| Path | Purpose |
+|---|---|
+| `data/` | Synthetic dataset and demo tickets |
+| `ml/` | Pipeline step scripts, evaluation gate (`gate.py`), PII masking, inference handler |
+| `pipeline/` | SageMaker Pipeline definition, run script, deployment script |
+| `app/` | Triage workflow, Bedrock client, output validation |
+| `infra/` | CloudFormation stack, setup and cleanup scripts |
+| `.github/workflows/` | Tests, training pipeline, and separate deployment workflow |
+| `docs/` | [Technical decision note](docs/technical-decision-note.md) and [evidence](docs/evidence/README.md) |
+
+## Run locally (no AWS account needed)
+
+Requires Python 3.9, the version used by the SageMaker image.
+
+```bash
+pip install -r requirements-dev.txt
+python -m pytest -v
+python scripts/local_pipeline.py                     # good model: gate passes
+python scripts/local_pipeline.py --label-noise 0.8   # bad model: gate rejects it
+```
+
+## Run in AWS (region ap-south-1)
+
+1. In AWS CloudShell, clone this repository and create the resources:
+   ```bash
+   bash infra/setup.sh <github-owner>/<github-repo>
+   ```
+2. In GitHub, add the repository secret `AWS_ACCOUNT_ID` (Settings > Secrets and variables > Actions).
+   No AWS keys are stored: GitHub obtains short-lived credentials through OIDC.
+3. Run the workflow **2 - Train and register**.
+4. Review the metrics, then approve the version:
+   ```bash
+   ARN=$(aws sagemaker list-model-packages --region ap-south-1 --model-package-group-name it-triage-classifier --sort-by CreationTime --sort-order Descending --query 'ModelPackageSummaryList[0].ModelPackageArn' --output text)
+   aws sagemaker update-model-package --region ap-south-1 --model-package-arn "$ARN" --model-approval-status Approved --approval-description "Metrics reviewed"
+   ```
+5. Run the workflow **3 - Deploy approved model**.
+6. Try it from CloudShell:
+   ```bash
+   pip install -r requirements.txt
+   python3 scripts/auth_demo.py
+   python3 -m app.main T-1001
+   python3 -m app.main T-1001 --scenario bedrock-down
+   python3 -m app.main T-1001 --scenario unsafe-output
+   ```
+7. After saving the evidence, delete everything:
+   ```bash
+   bash infra/cleanup.sh
+   ```
+
+## Rollback
+
+Run workflow 3 with an older approved version number. It redeploys that version, checks that the
+live endpoint uses it, and runs the smoke tests. See the decision note for details.
+
+## Reused code and contributions
+
+- No workshop code was reused.
+- Third-party components: scikit-learn, pandas, boto3, the AWS-managed SageMaker scikit-learn image,
+  and the GitHub actions `checkout`, `setup-python` and `configure-aws-credentials`.
+- AI assistance: the code and first drafts of the documents were produced with Claude Code.
+- My own contributions: _TO COMPLETE by the author_

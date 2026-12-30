@@ -1,0 +1,25 @@
+name: 2 - Train and register (SageMaker Pipeline)
+on:
+  workflow_dispatch:
+    inputs:
+      label_noise:
+        description: "Share of damaged training labels (0.0 = normal, 0.8 = gate failure test)"
+        default: "0.0"
+permissions: {contents: read, id-token: write}
+concurrency: ml-pipeline
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install boto3
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::${{ secrets.AWS_ACCOUNT_ID }}:role/it-triage-github-pipeline
+          aws-region: ap-south-1
+      - run: python pipeline/run_pipeline.py --label-noise "$LABEL_NOISE"
+        env:
+          LABEL_NOISE: ${{ inputs.label_noise }}
