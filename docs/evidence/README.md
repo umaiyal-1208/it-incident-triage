@@ -8,7 +8,7 @@ All ticket data is fabricated.
 | Automated cloud ML pipeline | Every step of the SageMaker Pipeline succeeded | [pipeline](01-pipeline-succeeded.png) |
 | Evaluation gate and failure test | A good model passes; a model trained on damaged labels is rejected | [gate results](06-tests-and-gate-failure.png) |
 | Registry, versioning and approval | Version 1 pending, deployment refused, then approved | [pending](02-registered-pending-approval.png), [refused](03-unapproved-deployment-refused.png), [approved](04-approved.png) |
-| Separate CI/CD deployment | CodeBuild ran the tests, then deployed and verified version 1 | [deployment](05-deployment-workflow.png), [tests](06-tests-and-gate-failure.png) |
+| Separate CI/CD deployment | CodeBuild ran the tests, then deployed and verified version 1. The approval event starts it automatically | [deployment](05-deployment-workflow.png), [tests](06-tests-and-gate-failure.png), [started by approval](12-approval-triggers-deployment.png) |
 | Authenticated inference | Unsigned request refused (403), signed request accepted (200) | [403 and 200](07-authenticated-inference.png) |
 | Rollback strategy | Explained in the decision note; rollback logic covered by tests, not run live | [note](../technical-decision-note.md), [tests](../../tests/test_deploy.py) |
 | FM integration and output validation | A validated handover note from Amazon Nova Micro | [result](08-fm-success-and-pii-masking.png) |
