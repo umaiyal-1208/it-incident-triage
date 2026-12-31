@@ -111,4 +111,9 @@ See the decision note for details.
 - Third-party components: scikit-learn, pandas, boto3, the AWS-managed SageMaker scikit-learn image,
   and the GitHub actions `checkout`, `setup-python` and `configure-aws-credentials`.
 - AI assistance: the code and first drafts of the documents were produced with Claude Code.
-- My own contributions: _TO COMPLETE by the author_
+- My own contributions: I chose AWS and the IT incident triage use case. I created the AWS account
+  and the GitHub repository, checked the account limits and the regions, and set up the resources.
+  I ran the SageMaker pipeline. When the register step failed because of a missing permission,
+  I traced the error in AWS, applied the corrected setup and ran the step again. I reviewed the evaluation scores and
+  approved model version 1. I also ran all the live tests (authentication, PII masking, unsafe
+  output, guardrail and Bedrock failure) and collected the evidence.

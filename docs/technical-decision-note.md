@@ -1,22 +1,24 @@
 # Technical Decision Note: IT Incident Triage
 
-**Architecture.** SageMaker Pipelines trains the classifier, AWS CodeBuild deploys it, and Bedrock provides the foundation model (FM). Both models are called from one small app, so masking and failure handling live in one place. All steps run as `ml.t3.medium` processing jobs because new AWS accounts have no training-job quota on CPU instances; the model (TF-IDF with logistic regression) trains in seconds. A serverless endpoint is used because it costs nothing while idle, at the price of a cold start.
+**What I built.** An IT service desk gets many tickets written in free text. My prototype does two things with each ticket. A machine learning model predicts which team should handle it, and a foundation model (Amazon Nova Micro on Bedrock) writes a short summary and handover note.
 
-**Registration criteria.** The test set contains only ticket scenarios not seen in training. A model is registered only if all of these hold:
+**Main decisions.** I used SageMaker Pipelines for training, CodeBuild for deployment and Bedrock for the foundation model. My new AWS account had no quota for normal CPU training jobs, so all the steps run as small `ml.t3.medium` processing jobs. This is enough because the model (TF-IDF with logistic regression) is small. I used a serverless endpoint because it costs nothing when nobody is using it. The downside is that the first request is slower.
 
-| Criterion | Minimum | Why |
+**When a model can be registered.** I test the model only on ticket scenarios it did not see in training. It must pass all four checks:
+
+| Check | Minimum | Why I chose it |
 |---|---|---|
-| Macro F1 | 0.80 | Every team counts equally, so a busy team cannot hide a weak one |
-| Lowest team recall | 0.60 | No team may have most of its tickets sent elsewhere |
-| Accuracy gain over majority guess | 0.40 | The model must be clearly better than no model |
-| Test tickets | 100 | Fewer would make the scores unreliable |
+| Macro F1 | 0.80 | Every team counts the same, even the small ones |
+| Lowest team recall | 0.60 | No team should lose most of its tickets |
+| Gain over guessing | 0.40 | The model must be clearly better than having no model |
+| Test tickets | 100 | With fewer tickets the scores are not reliable |
 
-A missing metric counts as a failure. The same `gate.py` runs locally and in the cloud. A model trained on 80% damaged labels is rejected, and the pipeline ends in a Fail step.
+My model got a macro F1 of 0.92 and passed. To test the gate, I trained a model on data with 80% wrong labels. It got 0.19 and was rejected.
 
-**Release criteria.** Passing the gate only registers a version as *PendingManualApproval*. A person reviews the metrics and approves it. The approval event starts a separate CodeBuild workflow, which runs all tests, refuses unapproved versions, deploys and verifies. The training and deployment roles are separate, neither can approve a model, and no access keys are stored. The endpoint accepts only IAM-signed requests.
+**When a model can be released.** Passing the gate is not enough. The model waits as *PendingManualApproval* until a person checks the scores and approves it. The approval starts a separate CodeBuild workflow, which runs the tests, deploys the model and checks it. A version that is not approved is refused. The endpoint only accepts requests signed with AWS credentials.
 
-**FM safety controls.** (1) Names, emails, phones, IDs, cards, IP addresses and secrets are masked before either model is called; if the check after masking still finds any, nothing is sent. (2) A Bedrock guardrail filters harmful content, prompt attacks and security-weakening advice. (3) The reply must match a strict JSON format and is rejected if it contains destructive commands, links, markup or personal data. Unsafe replies are withheld, never repaired. *Limitation:* free-text names are found only when they match the requester or follow a cue such as "my name is".
+**Keeping the foundation model safe.** Before a ticket goes to any model, names, emails, phone numbers, passwords and similar data are masked. If the masking is not complete, nothing is sent. A Bedrock guardrail blocks harmful content and prompt attacks. The app then checks the reply. It must have the correct JSON format and must not contain dangerous commands, links or personal data. An unsafe reply is never shown. One weak point is that a name is only found if it belongs to the requester or comes after words like "my name is".
 
-**Failure handling.** Calls have timeouts and at most three attempts. If the FM fails, the ticket keeps its predicted team and is flagged for a manual summary. If the classifier fails, or its confidence is below 0.50, the ticket goes to the manual queue. A malformed reply is retried once. Logs record reasons, never ticket text.
+**When something fails.** If Bedrock is down, the ticket still goes to the predicted team, and a person is asked to write the summary. If the classifier is down or its confidence is below 0.50, the ticket goes to a manual queue. Each call has a time limit and at most three attempts.
 
-**Rollback.** I would run the deployment workflow with the previous approved version number. SageMaker switches the endpoint only once the new configuration is healthy. I would verify it by checking that the live endpoint's model package ARN matches the requested version, that the smoke tests pass, and that CloudWatch shows no rise in 5xx errors. I would then mark the faulty version *Rejected* so it cannot be redeployed. If verification fails during any deployment, the script restores the previous configuration automatically.
+**Rollback.** If a new version causes problems, I would run the deployment workflow again with the older approved version number. To check it, I would confirm that the endpoint is using the older version, that the smoke tests pass, and that CloudWatch shows no increase in errors. Then I would mark the bad version as *Rejected* so that it cannot be deployed again. I did not do a live rollback, but the logic is covered by tests.
