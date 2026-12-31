@@ -9,7 +9,7 @@ permissions: {contents: read, id-token: write}
 concurrency: deploy
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     environment: production
     timeout-minutes: 45
     steps:
